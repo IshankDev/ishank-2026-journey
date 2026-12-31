@@ -1,5 +1,5 @@
-import ArchiveApp from "@/components/ArchiveApp";
+import JourneyApp from "@/components/JourneyApp";
 
 export default function Home() {
-  return <ArchiveApp />;
+  return <JourneyApp />;
 }

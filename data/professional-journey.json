@@ -76,25 +76,25 @@
       "id": "enterprise",
       "index": 3,
       "name": "Enterprise delivery and solution architecture",
-      "landmark": "The portal gate",
+      "landmark": "The stone gate",
       "terrain": "Foothills and cut stone",
       "headline": "Own the delivery",
       "summary": "Took on greater responsibility as a Solution Architect and Team Lead, particularly in the enterprise insurance technology domain: understanding complex business requirements, analyzing existing systems, translating functional requirements into technical solutions, coordinating development and managing delivery dependencies.",
       "stops": [
         {
-          "title": "Enterprise insurance portal modernization",
-          "detail": "Multiple enterprise insurance portal initiatives for an enterprise insurance client: business requirement analysis, source-code analysis, functional documentation, API understanding and low-code application development."
+          "title": "Enterprise application modernization",
+          "detail": "Multiple enterprise application initiatives: business requirement analysis, source-code analysis, functional documentation, API understanding and low-code application development."
         },
         {
-          "title": "Portal Facturación – Billing Portal",
-          "detail": "Took ownership of the portal's UI implementation. Coordinated with developers and UI designers. Completed the UI implementation within the planned timeline. Presented the completed implementation to stakeholders. Managed dependencies related to email, SSO, CAPTCHA and external APIs using mock data."
+          "title": "Enterprise UI delivery",
+          "detail": "Took ownership of the UI implementation. Coordinated with developers and UI designers. Completed the UI implementation within the planned timeline. Presented the completed implementation to stakeholders. Managed dependencies related to email, SSO, CAPTCHA and external APIs using mock data."
         },
         {
-          "title": "Customer Self-Service and other insurance portals",
-          "detail": "Functional and technical documentation. Analyzed existing portal implementations and APIs. Supported an initiative to consolidate multiple existing portals into a smaller number of unified platforms. Took ownership of Customer Self-Service-related analysis. Progressed into analysis and prompt creation for multiple insurance portals, including medical, advisor and claims-related applications."
+          "title": "Enterprise application analysis",
+          "detail": "Functional and technical documentation. Analyzed existing implementations and APIs. Supported an initiative to consolidate multiple existing applications into a smaller number of unified platforms. Progressed into analysis and prompt creation for multiple enterprise applications."
         },
         {
-          "title": "Enterprise motor insurance application",
+          "title": "Enterprise application integration",
           "detail": "Technical improvements and integration. Migrated email functionality from Gmail to SendGrid. Improved the existing email implementation, worked on server-side modules, offer-summary functionality using case record identification, offer-contract-related functionality, and validated email integration while investigating delivery dependencies."
         }
       ],
@@ -135,7 +135,7 @@
         },
         {
           "title": "Competing priorities",
-          "detail": "Managing competing priorities across multiple enterprise portal initiatives."
+          "detail": "Managing competing priorities across multiple enterprise initiatives."
         }
       ],
       "close": "Leadership showed up as ownership, coordination, and clearer technical decisions."

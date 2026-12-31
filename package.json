@@ -5,10 +5,12 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
+    "build:pages": "node scripts/build-pages.mjs",
     "start": "next start",
     "lint": "eslint",
     "data:fetch": "node scripts/fetch-data.mjs",
     "data:gemini": "node scripts/gemini-narrate.mjs",
+    "data:art": "node --env-file=.env.local scripts/gemini-journey-art.mjs",
     "data:refresh": "npm run data:fetch && npm run data:gemini"
   },
   "dependencies": {

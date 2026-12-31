@@ -20,6 +20,21 @@ const MONTHS = [
   "Dec",
 ];
 
+const MONTH_NAMES = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+
 function matches(
   article: TopicArticle,
   query: string,
@@ -36,7 +51,7 @@ function matches(
 export default function TopicsApp() {
   const articles = useMemo(() => datedArticles(), []);
   const tags = useMemo(() => allTags(articles), [articles]);
-  const [view, setView] = useState<"timeline" | "clusters">("timeline");
+  const [view, setView] = useState<"list" | "timeline" | "clusters">("list");
   const [query, setQuery] = useState("");
   const [theme, setTheme] = useState("");
   const [tag, setTag] = useState("");
@@ -55,7 +70,9 @@ export default function TopicsApp() {
           <h1>Every topic I covered in 2026</h1>
           <p className="narrator">
             {formatNumber(articles.length)} articles from DEV and Medium, deduped by
-            title. Posts without a real date or link are left out.
+            title. Posts without a real date or link are left out. The month list below
+            runs January through December; dated writing in this archive starts in
+            September.
           </p>
         </div>
         <nav>
@@ -67,6 +84,17 @@ export default function TopicsApp() {
         <div className="view-toggle" role="tablist" aria-label="Topic views">
           <button
             type="button"
+            role="tab"
+            aria-selected={view === "list"}
+            className={view === "list" ? "btn" : "btn ghost dark"}
+            onClick={() => setView("list")}
+          >
+            Month list
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={view === "timeline"}
             className={view === "timeline" ? "btn" : "btn ghost dark"}
             onClick={() => setView("timeline")}
           >
@@ -74,6 +102,8 @@ export default function TopicsApp() {
           </button>
           <button
             type="button"
+            role="tab"
+            aria-selected={view === "clusters"}
             className={view === "clusters" ? "btn" : "btn ghost dark"}
             onClick={() => setView("clusters")}
           >
@@ -106,9 +136,22 @@ export default function TopicsApp() {
 
       <div className="count-row">
         {MONTHS.map((label, index) => (
-          <span key={label} className="pill">
+          <a
+            key={label}
+            className="pill"
+            href={`#topics-month-${index + 1}`}
+            onClick={(event) => {
+              event.preventDefault();
+              setView("list");
+              window.setTimeout(() => {
+                document
+                  .getElementById(`topics-month-${index + 1}`)
+                  ?.scrollIntoView({ block: "start" });
+              }, 0);
+            }}
+          >
             {label} {counts[String(index + 1)] || 0}
-          </span>
+          </a>
         ))}
       </div>
       {themes.length ? (
@@ -131,7 +174,46 @@ export default function TopicsApp() {
         </p>
       )}
 
-      {view === "timeline" ? (
+      {view === "list" ? (
+        <section className="month-list-wrap" aria-label="Article topics by month">
+          {MONTH_NAMES.map((name, index) => {
+            const monthArticles = filtered.filter(
+              (article) => Number(article.publishedAt.slice(5, 7)) === index + 1,
+            );
+            return (
+              <article className="month-list" id={`topics-month-${index + 1}`} key={name}>
+                <header>
+                  <p className="eyebrow">{name} 2026</p>
+                  <h2>
+                    {monthArticles.length}{" "}
+                    {monthArticles.length === 1 ? "article" : "articles"}
+                  </h2>
+                </header>
+                {monthArticles.length ? (
+                  <ol>
+                    {monthArticles.map((article) => (
+                      <li key={String(article.id)}>
+                        <a href={article.url} target="_blank" rel="noreferrer">
+                          <time dateTime={article.publishedAt.slice(0, 10)}>
+                            {formatDate(article.publishedAt)}
+                          </time>
+                          <strong>{article.title}</strong>
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                ) : (
+                  <p className="empty-note">
+                    {query || theme || tag
+                      ? "No matching articles this month."
+                      : "No dated articles were published this month."}
+                  </p>
+                )}
+              </article>
+            );
+          })}
+        </section>
+      ) : view === "timeline" ? (
         <section className="timeline-wrap">
           <label className="zoom">
             Zoom

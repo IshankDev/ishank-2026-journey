@@ -1,7 +1,247 @@
 {
-  "generatedAt": null,
-  "model": null,
+  "generatedAt": "2026-12-31T04:44:36.161Z",
+  "model": "gemini-3.5-flash-lite",
   "source": "Google Gemini API",
-  "mappings": [],
-  "_comment": "Filled by scripts/gemini-narrate.mjs. Maps published posts to the five professional legs."
+  "mappings": [
+    {
+      "title": "OpenMontage: The Game-Changing AI Agent That Turned My Video Workflow Upside Down",
+      "legId": "ai",
+      "reason": "This is a hands-on piece exploring an open-source agentic video production system and its practical application in workflows."
+    },
+    {
+      "title": "OpenSEO: The Game-Changing Alternative I Discovered for Developers",
+      "legId": "foundation",
+      "reason": "It focuses on discovering and evaluating an application/developer tool as an alternative SEO solution."
+    },
+    {
+      "title": "GPT-6 Astra: My Deep Dive into the Future of Development",
+      "legId": "ai",
+      "reason": "This is a deep dive into an advanced LLM and its impact on professional workflows and software development."
+    },
+    {
+      "title": "Unlock Free Instagram Automation: My Deep Dive into OpenReply",
+      "legId": "foundation",
+      "reason": "It discusses building and exploring an application stack (Next.js, automation tools) to handle engagement."
+    },
+    {
+      "title": "DeerFlow: My Deep Dive into the Open-Source Super Agent Framework",
+      "legId": "ai",
+      "reason": "It covers hands-on experimentation with a multi-model AI agent framework."
+    },
+    {
+      "title": "Higgsfield Genjutsu: How I’m Redefining Video Production with AI",
+      "legId": "ai",
+      "reason": "This is an AI innovation article focusing on machine learning tools for video production."
+    },
+    {
+      "title": "Cursor Project: My Journey into the Future of Software Development",
+      "legId": "ai",
+      "reason": "It focuses on an AI-powered coding tool to improve productivity and manage development tasks."
+    },
+    {
+      "title": "Navigating the AI Frontier: My Deep Dive into the Manufact MCP Framework",
+      "legId": "ai",
+      "reason": "This is a hands-on exploration of an AI framework and Model Context Protocol (MCP)."
+    },
+    {
+      "title": "Navigating the AI Frontier: My Deep Dive into the Bifrost Maxim AI Gateway",
+      "legId": "ai",
+      "reason": "It explores AI integration challenges and gateway tools for LLMs."
+    },
+    {
+      "title": "Unifying Your AI Future: My Deep Dive into Agentgateway for LLMs, MCP, and A2A",
+      "legId": "ai",
+      "reason": "This article deals with unifying AI services, LLMs, and MCP architectures."
+    },
+    {
+      "title": "Open Code Review Alibaba: My Deep Dive into the Hybrid AI That's Changing PRs",
+      "legId": "ai",
+      "reason": "It evaluates a hybrid AI solution designed to handle code reviews and Pull Requests."
+    },
+    {
+      "title": "Supercharging Your Security Audits: My Deep Dive into a Game-Changing AI Skill",
+      "legId": "ai",
+      "reason": "This is a hands-on look at leveraging AI skills and models for security auditing."
+    },
+    {
+      "title": "ChatGPT Dots: What OpenAI's Always-On Agents Mean for How I Work as a Lead SWE",
+      "legId": "ai",
+      "reason": "It covers always-on AI agents and their practical integration into daily engineering work."
+    },
+    {
+      "title": "I Gave Two TypeScript Agent Sessions One Shared Memory With Hindsight (No LLM Key)",
+      "legId": "learning",
+      "reason": "Explores structured development specifications and documentation/memory integration to improve AI-powered engineering tools."
+    },
+    {
+      "title": "I Pointed Matryoshka's MCP Server at War and Peace and a 10k-Line Log, With No LLM Key",
+      "legId": "ai",
+      "reason": "A hands-on testing piece focused directly on MCP servers and AI tool interactions."
+    },
+    {
+      "title": "I Ran PI-Desktop's Plan, Goal and Subagent Modes on a 1.7B Local Model. Here's What Broke.",
+      "legId": "ai",
+      "reason": "A hands-on test of subagent and planning modes on a local AI model."
+    },
+    {
+      "title": "I Pointed REA at a 100 MB Electron App. Here's What It Found and the Two Preload Files It Missed.",
+      "legId": "ai",
+      "reason": "A practical test of a reverse-engineering AI/MCP tool against a real application binary."
+    },
+    {
+      "title": "I Ran Anatomy's /anatomy Skill on a 1.7B Local Model. The Kit Passed Every Check; the Figure Was 738 Bytes.",
+      "legId": "ai",
+      "reason": "Hands-on testing of an AI skill and local model capabilities."
+    },
+    {
+      "title": "PlxNative: A Fast Native Plex Client for LG webOS TVs, Built in Rust",
+      "legId": "foundation",
+      "reason": "Focused on modern software engineering and building a performant native application in Rust."
+    },
+    {
+      "title": "graphify: Turn Your Codebase into a Knowledge Graph for AI Coding Agents",
+      "legId": "ai",
+      "reason": "A tooling piece designed specifically to feed codebase contexts into AI coding agents."
+    },
+    {
+      "title": "ScaleDown CDMs: Fast, Cheap Classify, Extract and Summarize Models Tested",
+      "legId": "ai",
+      "reason": "An evaluation and benchmark of small LLMs and classification models."
+    },
+    {
+      "title": "Claude Duet vs Grok Bot vs Muse vs Dots: Always-On AI Agents Compared (2026)",
+      "legId": "ai",
+      "reason": "A comparison and evaluation of always-on AI agent platforms."
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Bolt E4B: Running an Offline Voice Agent With Tool Calling on a CPU",
+      "legId": "ai",
+      "reason": "A hands-on test of an offline AI voice agent performing tool calling."
+    },
+    {
+      "title": "HackerShelf: The Books Hacker News Recommends, Rebuilt from Karpathy's HackerTube with Cursor",
+      "legId": "foundation",
+      "reason": "Building a functional application using modern AI developer tools (Cursor)."
+    },
+    {
+      "title": "Aura Autopilot Review: An Open-Source AI Agent That Playtests Your Godot, Unity and Unreal Games",
+      "legId": "ai",
+      "reason": "Evaluates an open-source AI agent designed for automated game playtesting."
+    },
+    {
+      "title": "Gemini Omni 1.2 Flash Generates and Edits 15-Second Videos in the Gemini API for $0.07 a Second",
+      "legId": "ai",
+      "reason": "Explores generative AI APIs and video editing capabilities via LLM models."
+    },
+    {
+      "title": "billion-context Hands-On: Compressing Coding-Agent History to Fit a Small Context Window",
+      "legId": "learning",
+      "reason": "Focuses on structuring and compressing context windows for AI-powered engineering tools."
+    },
+    {
+      "title": "claude-mem Hands-On: Persistent Memory for AI Coding Agents Across Sessions",
+      "legId": "ai",
+      "reason": "A hands-on review of persistent memory implementations for AI coding agents."
+    },
+    {
+      "title": "AWS Emulator Hands-On: Test S3, Lambda and DynamoDB Locally With a Coding Agent",
+      "legId": "foundation",
+      "reason": "Focuses on local serverless application architecture, Docker emulation, and enterprise-adjacent cloud tooling."
+    },
+    {
+      "title": "T3 Code Hands-On: A Coding Agent Restyles Its Own IDE Through MCP Theme Tools",
+      "legId": "ai",
+      "reason": "A hands-on test of coding agents and MCP theme tools modifying an IDE."
+    },
+    {
+      "title": "Agent37 Hands-On: Coding Agent Sandboxes Priced Against Vercel Sandbox and E2B",
+      "legId": "ai",
+      "reason": "Evaluates AI agent sandboxes, performance, and infrastructure costs for coding agents."
+    },
+    {
+      "title": "Google ARTEMIS Hands-On: Letting AI Coding Agents Control an Android Emulator Over MCP",
+      "legId": "ai",
+      "reason": "A hands-on test integrating an AI coding agent with an Android emulator via MCP."
+    },
+    {
+      "title": "Cicada Hands-On: Free Open-Source Live Translation and Interpreter for Zoom, Teams and Google Meet",
+      "legId": "foundation",
+      "reason": "Building or utilizing an open-source utility application for live communication handling."
+    },
+    {
+      "title": "Vercel Board Hands-On: Open-Source Message Board Where Coding Agents Claim Tasks and Ask for Approval",
+      "legId": "ai",
+      "reason": "Examines an open-source collaboration platform specifically built for AI coding agents."
+    },
+    {
+      "title": "OCRia-nano-1 Hands-On: LlamaIndex's 8.1M-Parameter CPU Model for OCR, Tables and Layout, Tested Against Tesseract",
+      "legId": "ai",
+      "reason": "A technical test of a small specialized CPU model for layout and OCR tasks."
+    },
+    {
+      "title": "unkernel Hands-On: A Real Linux Kernel in WebAssembly as a Throwaway Machine for Coding Agents",
+      "legId": "foundation",
+      "reason": "Explores advanced application development, WebAssembly, and lightweight virtualization sandboxes."
+    },
+    {
+      "title": "PhoneBox Hands-On: Turn an Old Android Phone Into a Linux Desk Panel and Cursor Approval Button",
+      "legId": "foundation",
+      "reason": "Involves building hardware/software integration and developer workflow utilities."
+    },
+    {
+      "title": "Prattle Hands-On: Team Chat for AI Coding Agents Over Remote MCP, Tested With OpenCode",
+      "legId": "ai",
+      "reason": "Tests a remote MCP system designed for team chat interactions between AI coding agents."
+    },
+    {
+      "title": "Qwen4-35B-A3B as a Local Coding Agent on a 16 GB CPU: OpenCode and llama.cpp vs Gemini Flash",
+      "legId": "ai",
+      "reason": "A hands-on evaluation of running local models as coding agents."
+    },
+    {
+      "title": "MedGemma 2 E4B as an Offline Clinical Agent on a 16 GB CPU: Tool Calling, FHIR and Chest X-rays",
+      "legId": "ai",
+      "reason": "Tests a specialized offline healthcare model with tool calling capabilities."
+    },
+    {
+      "title": "Render Workflows + Sandboxes: I Ran My AI Agent on 25 Real Bugs at Once",
+      "legId": "ai",
+      "reason": "Parallel execution of AI coding agents across multiple sandboxes to solve bugs."
+    },
+    {
+      "title": "TanStack Oracles: My AI Coding Agent Caught 5 Bugs My 100%-Coverage Tests Missed",
+      "legId": "ai",
+      "reason": "Uses an AI coding agent and automated oracles to test software code quality."
+    },
+    {
+      "title": "Context Mode for AI Coding Agents: I Measured 43% Less Peak Context on a Real Repo",
+      "legId": "learning",
+      "reason": "Explores context engineering and optimization processes for AI-powered engineering tools."
+    },
+    {
+      "title": "AWS Amplify Gen 3 With an AI Agent: I Measured 121s Cold, 44s Warm, and Live RLS Attacks",
+      "legId": "foundation",
+      "reason": "Builds and evaluates a full-stack modern application architecture with AWS, Next.js, and Postgres."
+    },
+    {
+      "title": "Anthropic's Rattle + My AI Agent: 82s to a Proved clamp, a $0 Bootstrap, and a Broken max Caught",
+      "legId": "ai",
+      "reason": "A hands-on verification experiment using a programming language with an AI coding agent."
+    },
+    {
+      "title": "Gemini Helium vs Gemini 4 Hydrogen: I Tested Google's Token and Cost Claims on TypeScript",
+      "legId": "ai",
+      "reason": "Benchmarking token efficiency, costs, and model performance on coding tasks."
+    },
+    {
+      "title": "Freefall AI Agent Benchmark: 17.5 ms Instant Commands, a 4.8 s Live Task, and the v0.3.1 Safety Fix",
+      "legId": "ai",
+      "reason": "Benchmark testing of an AI agent system's response times and task execution."
+    },
+    {
+      "title": "Your AI Doesn't Need Chrome: I Benchmarked Obscura vs. Blood Browser vs. Chromium",
+      "legId": "ai",
+      "reason": "A performance benchmark comparing lightweight headless browsers designed for AI and MCP tools."
+    }
+  ]
 }

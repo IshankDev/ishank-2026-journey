@@ -1,4 +1,5 @@
 import { archive, geminiArchive, professionalJourney } from "@/lib/archive";
+import { askJson, askOptions } from "@/lib/ask-cors";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -53,10 +54,15 @@ function groundingPacket() {
   };
 }
 
+export async function OPTIONS(request: Request) {
+  return askOptions(request);
+}
+
 export async function POST(request: Request) {
   const key = process.env.GEMINI_API_KEY?.trim();
   if (!key) {
-    return Response.json(
+    return askJson(
+      request,
       {
         error: "coming_soon",
         message:
@@ -67,7 +73,8 @@ export async function POST(request: Request) {
   }
 
   if (!allow(clientKey(request))) {
-    return Response.json(
+    return askJson(
+      request,
       { error: "rate_limited", message: "Please wait a few minutes and try again." },
       { status: 429 },
     );
@@ -78,11 +85,12 @@ export async function POST(request: Request) {
     const body = (await request.json()) as { question?: string };
     question = String(body.question || "").trim();
   } catch {
-    return Response.json({ error: "invalid_json" }, { status: 400 });
+    return askJson(request, { error: "invalid_json" }, { status: 400 });
   }
 
   if (question.length < 3 || question.length > 280) {
-    return Response.json(
+    return askJson(
+      request,
       { error: "invalid_question", message: "Ask a question between 3 and 280 characters." },
       { status: 400 },
     );
@@ -102,7 +110,8 @@ export async function POST(request: Request) {
 Use ONLY the JSON data and the professional journey text below. If the answer is not in those sources, say you do not have that fact.
 Do not invent talks, jobs, trips, metrics, employers, clients, dates, or personal events.
 The professional milestones have no dates. Do not assign them to months.
-Do not name any insurance client.
+Do not name any insurance client or any client portal, product, or application name.
+If a question uses a restricted product name, answer from the generic enterprise notes without repeating that name.
 Keep the reply concise and professional.
 
 PROFESSIONAL JOURNEY SOURCE:
@@ -140,11 +149,12 @@ ${question}`;
       .join("")
       .trim();
     if (answer) {
-      return Response.json({ answer, model });
+      return askJson(request, { answer, model });
     }
   }
 
-  return Response.json(
+  return askJson(
+    request,
     { error: "gemini_failed", message: "The archive could not complete that question." },
     { status: 502 },
   );

@@ -1,4 +1,4 @@
-# My Professional Journey – 2026 (provided by Ishank, verbatim source)
+# My Professional Journey – 2026 (provided by Ishank; client portal names removed)
 
 A year of technical growth, leadership, innovation, and stepping into solution architecture.
 
@@ -40,24 +40,23 @@ Explored Cursor, Kiro, Claude and GitHub Copilot. Biggest learning: AI-generated
 ## 3. Taking ownership of enterprise projects and solution architecture
 Took on greater responsibility as a Solution Architect and Team Lead, particularly in the enterprise insurance technology domain: understanding complex business requirements, analyzing existing systems, translating functional requirements into technical solutions, coordinating development and managing delivery dependencies.
 
-### Enterprise insurance portal modernization
-Multiple enterprise insurance portal initiatives: business requirement analysis, source-code analysis, functional documentation, API understanding and low-code application development.
+### Enterprise application modernization
+Multiple enterprise application initiatives: business requirement analysis, source-code analysis, functional documentation, API understanding and low-code application development.
 
-### Portal Facturación – Billing Portal
-- Took ownership of the portal's UI implementation.
+### Enterprise UI delivery
+- Took ownership of the UI implementation.
 - Coordinated with developers and UI designers.
 - Completed the UI implementation within the planned timeline.
 - Presented the completed implementation to stakeholders.
 - Managed dependencies related to email, SSO, CAPTCHA and external APIs using mock data.
 
-### Customer Self-Service and other insurance portals
+### Enterprise application analysis
 - Functional and technical documentation.
-- Analyzed existing portal implementations and APIs.
-- Supported an initiative to consolidate multiple existing portals into a smaller number of unified platforms.
-- Took ownership of Customer Self-Service-related analysis.
-- Progressed into analysis and prompt creation for multiple insurance portals, including medical, advisor and claims-related applications.
+- Analyzed existing implementations and APIs.
+- Supported an initiative to consolidate multiple existing applications into a smaller number of unified platforms.
+- Progressed into analysis and prompt creation for multiple enterprise applications.
 
-### Enterprise motor insurance application
+### Enterprise application integration
 Technical improvements and integration; migrated email functionality from Gmail to SendGrid:
 - Understanding and improving the existing email implementation.
 - Server-side modules.
@@ -72,7 +71,7 @@ Technical improvements and integration; migrated email functionality from Gmail 
 - Communicating technical dependencies and implementation challenges.
 - Supporting knowledge transfer and helping team members understand application requirements.
 - Evaluating technical approaches before development rather than directly jumping into implementation.
-- Managing competing priorities across multiple enterprise portal initiatives.
+- Managing competing priorities across multiple enterprise initiatives.
 Became more conscious of communication, documentation and stakeholder alignment.
 
 ## 5. Continuous learning and professional development

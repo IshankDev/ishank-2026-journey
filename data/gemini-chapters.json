@@ -1,8 +1,166 @@
 {
-  "generatedAt": null,
-  "model": null,
+  "generatedAt": "2026-12-31T04:44:30.448Z",
+  "model": "gemini-3.5-flash-lite",
   "source": "Google Gemini API",
-  "themes": [],
-  "months": [],
-  "_comment": "Filled by scripts/gemini-narrate.mjs. Empty until that script has been run with GEMINI_API_KEY."
+  "themes": [
+    {
+      "name": "Coding Agents and Frameworks",
+      "summary": "Exploration of autonomous coding agents, multi-agent frameworks, persistent memory, and MCP tool integrations across development environments.",
+      "arc": "Starting with broad surveys of agent frameworks in September, the focus shifted toward memory, context compression, and specialized IDE execution through late autumn.",
+      "articleTitles": [
+        "DeerFlow: My Deep Dive into the Open-Source Super Agent Framework",
+        "I Gave Two TypeScript Agent Sessions One Shared Memory With Hindsight (No LLM Key)",
+        "claude-mem Hands-On: Persistent Memory for AI Coding Agents Across Sessions",
+        "T3 Code Hands-On: A Coding Agent Restyles Its Own IDE Through MCP Theme Tools",
+        "Agent37 Hands-On: Coding Agent Sandboxes Priced Against Vercel Sandbox and E2B",
+        "Vercel Board Hands-On: Open-Source Message Board Where Coding Agents Claim Tasks and Ask for Approval",
+        "Prattle Hands-On: Team Chat for AI Coding Agents Over Remote MCP, Tested With OpenCode",
+        "Render Workflows + Sandboxes: I Ran My AI Agent on 25 Real Bugs at Once",
+        "Context Mode for AI Coding Agents: I Measured 43% Less Peak Context on a Real Repo",
+        "Freefall AI Agent Benchmark: 17.5 ms Instant Commands, a 4.8 s Live Task, and the v0.3.1 Safety Fix"
+      ]
+    },
+    {
+      "name": "Local LLMs and Hardware Efficiency",
+      "summary": "Hands-on benchmarking of small local models, CPU inference, quantization, and specialized tools running offline.",
+      "arc": "Progressed from cloud-heavy workflows to rigorous evaluation of sub-2B and quantized local models running entirely on CPUs by year-end.",
+      "articleTitles": [
+        "I Ran PI-Desktop's Plan, Goal and Subagent Modes on a 1.7B Local Model. Here's What Broke.",
+        "I Ran Anatomy's /anatomy Skill on a 1.7B Local Model. The Kit Passed Every Check; the Figure Was 738 Bytes.",
+        "NVIDIA Nemotron 3.5 Bolt E4B: Running an Offline Voice Agent With Tool Calling on a CPU",
+        "OCRia-nano-1 Hands-On: LlamaIndex's 8.1M-Parameter CPU Model for OCR, Tables and Layout, Tested Against Tesseract",
+        "Qwen4-35B-A3B as a Local Coding Agent on a 16 GB CPU: OpenCode and llama.cpp vs Gemini Flash",
+        "MedGemma 2 E4B as an Offline Clinical Agent on a 16 GB CPU: Tool Calling, FHIR and Chest X-rays"
+      ]
+    },
+    {
+      "name": "Model Context Protocol (MCP) and Gateways",
+      "summary": "Deep dives into Model Context Protocol servers, unified AI gateways, and secure cross-tool communication architectures.",
+      "arc": "Evolved from early frontier gateway integrations in September into deep hands-on testing of reverse-engineering and mobile emulation MCP servers.",
+      "articleTitles": [
+        "Navigating the AI Frontier: My Deep Dive into the Manufact MCP Framework",
+        "Navigating the AI Frontier: My Deep Dive into the Bifrost Maxim AI Gateway",
+        "Unifying Your AI Future: My Deep Dive into Agentgateway for LLMs, MCP, and A2A",
+        "I Pointed Matryoshka's MCP Server at War and Peace and a 10k-Line Log, With No LLM Key",
+        "I Pointed REA at a 100 MB Electron App. Here's What It Found and the Two Preload Files It Missed",
+        "Google ARTEMIS Hands-On: Letting AI Coding Agents Control an Android Emulator Over MCP"
+      ]
+    },
+    {
+      "name": "AI Tooling and Productivity Apps",
+      "summary": "Practical implementations of AI across video workflows, SEO alternatives, security auditing, and web development utilities.",
+      "arc": "Opened with creative and productivity workflows in September and expanded into browser benchmarking and desktop utilities by December.",
+      "articleTitles": [
+        "OpenMontage: The Game-Changing AI Agent That Turned My Video Workflow Upside Down",
+        "OpenSEO: The Game-Changing Alternative I Discovered for Developers",
+        "Unlock Free Instagram Automation: My Deep Dive into OpenReply",
+        "Higgsfield Genjutsu: How I’m Redefining Video Production with AI",
+        "Cursor Project: My Journey into the Future of Software Development",
+        "Supercharging Your Security Audits: My Deep Dive into a Game-Changing AI Skill",
+        "HackerShelf: The Books Hacker News Recommends, Rebuilt from Karpathy's HackerTube with Cursor",
+        "Your AI Doesn't Need Chrome: I Benchmarked Obscura vs. Blood Browser vs. Chromium"
+      ]
+    },
+    {
+      "name": "Cloud, Infrastructure, and Security Sandboxes",
+      "summary": "Testing isolated execution environments, WebAssembly kernels, AWS local emulators, and database security rules.",
+      "arc": "Advanced from architectural gateway discussions to containerized and WASM-based sandboxes for secure agentic execution.",
+      "articleTitles": [
+        "AWS Emulator Hands-On: Test S3, Lambda and DynamoDB Locally With a Coding Agent",
+        "unkernel Hands-On: A Real Linux Kernel in WebAssembly as a Throwaway Machine for Coding Agents",
+        "AWS Amplify Gen 3 With an AI Agent: I Measured 121s Cold, 44s Warm, and Live RLS Attacks",
+        "Anthropic's Rattle + My AI Agent: 82s to a Proved clamp, a $0 Bootstrap, and a Broken max Caught"
+      ]
+    },
+    {
+      "name": "Frontier Models and Performance Benchmarking",
+      "summary": "Comparative analysis of major model releases, context window efficiency, token costs, and proprietary agent behaviors.",
+      "arc": "Tracked the rapid evolution of proprietary models from September announcements to precise cost and token efficiency benchmarks in December.",
+      "articleTitles": [
+        "GPT-6 Astra: My Deep Dive into the Future of Development",
+        "Open Code Review Alibaba: My Deep Dive into the Hybrid AI That's Changing PRs",
+        "ChatGPT Dots: What OpenAI's Always-On Agents Mean for How I Work as a Lead SWE",
+        "ScaleDown CDMs: Fast, Cheap Classify, Extract and Summarize Models Tested",
+        "Claude Duet vs Grok Bot vs Muse vs Dots: Always-On AI Agents Compared (2026)",
+        "Gemini Omni 1.2 Flash Generates and Edits 15-Second Videos in the Gemini API for $0.07 a Second",
+        "billion-context Hands-On: Compressing Coding-Agent History to Fit a Small Context Window",
+        "Gemini Helium vs Gemini 4 Hydrogen: I Tested Google's Token and Cost Claims on TypeScript"
+      ]
+    },
+    {
+      "name": "Open Source Systems and Native Apps",
+      "summary": "Building and testing open-source software, native Rust TV clients, and specialized gaming and translation utilities.",
+      "arc": "Branched out into specialized open-source development, including native Rust applications and game testing agents.",
+      "articleTitles": [
+        "PlxNative: A Fast Native Plex Client for LG webOS TVs, Built in Rust",
+        "graphify: Turn Your Codebase into a Knowledge Graph for AI Coding Agents",
+        "Aura Autopilot Review: An Open-Source AI Agent That Playtests Your Godot, Unity and Unreal Games",
+        "Cicada Hands-On: Free Open-Source Live Translation and Interpreter for Zoom, Teams and Google Meet",
+        "PhoneBox Hands-On: Turn an Old Android Phone Into a Linux Desk Panel and Cursor Approval Button",
+        "TanStack Oracles: My AI Coding Agent Caught 5 Bugs My 100%-Coverage Tests Missed"
+      ]
+    }
+  ],
+  "months": [
+    {
+      "month": 1,
+      "narrator": "No articles were published this month. Focus remained entirely on GitHub contributions, totaling 23.",
+      "theme": "Open Source Systems and Native Apps"
+    },
+    {
+      "month": 2,
+      "narrator": "No articles were published this month, with activity recorded at 14 GitHub contributions.",
+      "theme": "Open Source Systems and Native Apps"
+    },
+    {
+      "month": 3,
+      "narrator": "No articles were published this month, accompanied by 3 GitHub contributions.",
+      "theme": "Open Source Systems and Native Apps"
+    },
+    {
+      "month": 4,
+      "narrator": "No articles were published this month, maintaining steady development with 6 GitHub contributions.",
+      "theme": "Open Source Systems and Native Apps"
+    },
+    {
+      "month": 5,
+      "narrator": "No articles were published this month, noting 4 GitHub contributions.",
+      "theme": "Open Source Systems and Native Apps"
+    },
+    {
+      "month": 6,
+      "narrator": "No articles were published this month, registering 4 GitHub contributions.",
+      "theme": "Open Source Systems and Native Apps"
+    },
+    {
+      "month": 7,
+      "narrator": "No articles were published this month, while GitHub activity surged to 139 contributions across repositories including chromium-migrate, dify, gemini-cli, open-design, and RunnerGallery.",
+      "theme": "Open Source Systems and Native Apps"
+    },
+    {
+      "month": 8,
+      "narrator": "No articles were published this month, alongside 44 GitHub contributions.",
+      "theme": "Open Source Systems and Native Apps"
+    },
+    {
+      "month": 9,
+      "narrator": "Published 13 articles totaling 24,833 words, exploring video workflows, frontier AI models, MCP frameworks, and security audits. GitHub activity included 13 contributions and work on the 3d-print-product-catalog repository.",
+      "theme": "Frontier Models and Performance Benchmarking"
+    },
+    {
+      "month": 10,
+      "narrator": "Authored 10 articles totaling 18,489 words, focusing on local small language models, persistent memory, and knowledge graphs. Recorded 12 GitHub contributions, including work on the weave-decision-explorer repository.",
+      "theme": "Local LLMs and Hardware Efficiency"
+    },
+    {
+      "month": 11,
+      "narrator": "Released 12 articles totaling 26,317 words, detailing agent sandboxes, IDE themes, and local OCR models. Contributed 20 commits on GitHub, updating the hackershelf and inknest-article-platform repositories.",
+      "theme": "Coding Agents and Frameworks"
+    },
+    {
+      "month": 12,
+      "narrator": "Delivered 13 articles totaling 28,340 words, covering WebAssembly kernels, CPU inference for local agents, parallel bug fixing, and browser benchmarks. Registered 33 GitHub contributions across repositories including ishank-2026-journey, rattle-hands-on, slugify, and render-fix-my-tests-agent.",
+      "theme": "Cloud, Infrastructure, and Security Sandboxes"
+    }
+  ]
 }

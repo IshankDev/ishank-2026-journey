@@ -1,8 +1,8 @@
 # Ishank's 2026
 
-A scroll-driven archive of Ishank Choudhary's 2026 work year. The main journey follows five professional legs: technical foundation, AI innovation, enterprise delivery and solution architecture, leadership, and continuous learning. A separate month-by-month layer shows the dated public record of articles and GitHub activity. The road from desert terrain toward the mountains is a visual metaphor for that year of work.
+A scroll-driven journey through Ishank Choudhary's 2026 work year. After a topographic loader and a desert-road hero, the visitor opens a 3D overview map, then travels five professional legs: technical foundation, AI innovation, enterprise delivery and solution architecture, leadership, and continuous learning. Each leg has a chapter hero, a welcome collage, an about panel, roadside stories, and a miniature 3D drive. Visiting a leg collects a stamp. A separate month-by-month layer shows the dated public record of articles and GitHub activity. The illustrated portrait in `public/portrait.png` is used on the hero, chapter collages, about panels, and the 2027 exit.
 
-`/topics` collects every 2026 article from DEV and Medium in one place, with a timeline view and Gemini topic clusters.
+`/topics` collects every 2026 article from DEV and Medium in one place. The default view is a January–December list of article titles, with a timeline and Gemini topic clusters beside it. Dated articles in the archive start in September.
 
 ## Stack
 
@@ -39,9 +39,11 @@ GEMINI_API_KEY=your_key npm run data:gemini
 
 The site reads those committed files, so a key is not required to browse the archive.
 
-2. **Topics page.** `/topics` uses the committed Gemini themes, including each theme's one-line arc summary.
+2. **Topics page.** `/topics` lists every dated article by month from January to December, and uses the committed Gemini themes, including each theme's one-line arc summary.
 
 3. **Live questions.** `POST /api/ask` sends the visitor's question to Gemini with the year's JSON and the professional journey text as the only grounding context. The route reads `GEMINI_API_KEY` from the environment. If the key is unset, the box shows a coming-soon state and the rest of the site still works.
+
+4. **Journey stills.** `npm run data:art` asks a Gemini image model to restage the portrait into chapter scenes and writes them to `public/journey/`. That pass needs image-generation quota on the same key. The site still uses the original portrait if those stills are missing.
 
 Get a key from [Google AI Studio](https://aistudio.google.com/apikey).
 
@@ -61,6 +63,15 @@ npm run build
 npm start
 ```
 
+The live archive is published at [https://ishankdev.in/2026/](https://ishankdev.in/2026/). GitHub Pages serves the static export from that path. Ask my 2026 stays on a Netlify function so the Gemini key never ships to the browser:
+
+```bash
+# After the Netlify site is linked and GEMINI_API_KEY is set:
+NEXT_PUBLIC_ASK_ORIGIN=https://YOUR-SITE.netlify.app npm run build:pages
+```
+
+Copy `out/` to the Pages repo as `/2026`.
+
 ## Motion and audio
 
-Desktop and mobile both use the scroll journey. `prefers-reduced-motion` skips the 3D canvas, Lenis smoothing, and kinetic transitions, and shows the same chapters as a static archive. Ambient audio is optional, synthesized in the browser, and off until the visitor opts in.
+Desktop and mobile both use the scroll journey. `prefers-reduced-motion` skips the 3D canvas, Lenis smoothing, and kinetic transitions, and shows the same chapters as a static archive. Ambient audio is optional, synthesized in the browser, and off until the visitor opts in. Collected stamps are stored in the browser.

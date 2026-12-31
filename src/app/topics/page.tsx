@@ -3,7 +3,7 @@ import TopicsApp from "@/components/TopicsApp";
 export const metadata = {
   title: "Every topic I covered in 2026 · Ishank's 2026",
   description:
-    "The full 2026 writing archive from DEV and Medium, shown as a timeline and as topic clusters.",
+    "Every dated 2026 article from DEV and Medium, listed month by month from January to December.",
 };
 
 export default function TopicsPage() {

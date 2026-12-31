@@ -41,7 +41,7 @@ The site reads those committed files, so a key is not required to browse the arc
 
 2. **Topics page.** `/topics` lists every dated article by month from January to December, and uses the committed Gemini themes, including each theme's one-line arc summary.
 
-3. **Live questions.** `POST /api/ask` sends the visitor's question to Gemini with the year's JSON and the professional journey text as the only grounding context. The route reads `GEMINI_API_KEY` from the environment. If the key is unset, the box shows a coming-soon state and the rest of the site still works.
+3. **Live questions.** `POST /api/ask` sends the visitor's question to Gemini with the year's JSON, `data/gemini-chapters.json`, `data/gemini-legs.json`, and the professional journey text as the grounding context. Theme questions can use the committed per-theme article counts. The route reads `GEMINI_API_KEY` from the environment. If the key is unset, the box shows a coming-soon state and the rest of the site still works.
 
 4. **Journey stills.** `npm run data:art` asks a Gemini image model to restage the portrait into chapter scenes and writes them to `public/journey/`. That pass needs image-generation quota on the same key. The site still uses the original portrait if those stills are missing.
 

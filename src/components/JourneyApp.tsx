@@ -747,8 +747,8 @@ export default function JourneyApp() {
                   <p className="eyebrow">Google Gemini · grounded on this archive</p>
                   <h2>Ask my 2026</h2>
                   <p className="narrator">
-                    Questions are answered only from the year&apos;s committed data and the
-                    professional journey notes.
+                    Questions are answered only from the year&apos;s committed data, the
+                    Gemini theme clusters, and the professional journey notes.
                   </p>
                   {askReady ? (
                     <>

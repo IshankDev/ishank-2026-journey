@@ -1,4 +1,9 @@
-import { archive, geminiArchive, professionalJourney } from "@/lib/archive";
+import {
+  archive,
+  geminiArchive,
+  geminiLegMap,
+  professionalJourney,
+} from "@/lib/archive";
 import { askJson, askOptions } from "@/lib/ask-cors";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -27,10 +32,51 @@ function allow(key: string) {
   return true;
 }
 
+function geminiChaptersPacket() {
+  const themes = geminiArchive.themes.map((theme) => ({
+    name: theme.name,
+    summary: theme.summary,
+    arc: theme.arc,
+    articleCount: theme.articleTitles.length,
+    articleTitles: theme.articleTitles,
+  }));
+  const ranked = [...themes].sort(
+    (left, right) => right.articleCount - left.articleCount,
+  );
+  const topCount = ranked[0]?.articleCount ?? 0;
+
+  return {
+    sourceFile: "data/gemini-chapters.json",
+    generatedAt: geminiArchive.generatedAt,
+    model: geminiArchive.model,
+    source: geminiArchive.source,
+    themeCounts: themes.map((theme) => ({
+      name: theme.name,
+      articleCount: theme.articleCount,
+    })),
+    mostWrittenThemes: ranked
+      .filter((theme) => theme.articleCount === topCount && topCount > 0)
+      .map((theme) => ({
+        name: theme.name,
+        articleCount: theme.articleCount,
+      })),
+    themes,
+    months: geminiArchive.months,
+  };
+}
+
 function groundingPacket() {
   return {
     person: archive.person,
     totals: archive.totals,
+    geminiChapters: geminiChaptersPacket(),
+    geminiLegs: {
+      sourceFile: "data/gemini-legs.json",
+      generatedAt: geminiLegMap.generatedAt,
+      model: geminiLegMap.model,
+      source: geminiLegMap.source,
+      mappings: geminiLegMap.mappings,
+    },
     months: archive.months,
     articles: archive.articles.map((article) => ({
       title: article.title,
@@ -49,7 +95,6 @@ function groundingPacket() {
       fork: repo.fork,
       url: repo.url,
     })),
-    themes: geminiArchive.themes,
     professionalJourney,
   };
 }
@@ -108,6 +153,9 @@ export async function POST(request: Request) {
 
   const prompt = `You answer questions about Ishank Choudhary's 2026 work archive.
 Use ONLY the JSON data and the professional journey text below. If the answer is not in those sources, say you do not have that fact.
+The JSON includes data/gemini-chapters.json as geminiChapters. Use geminiChapters.themeCounts, geminiChapters.mostWrittenThemes, and geminiChapters.themes for questions about writing themes, theme article counts, monthly Gemini narrator lines, and which theme was written about most.
+articleCount is the number of 2026 articles Gemini placed in that theme. You may compare those counts.
+geminiLegs maps article titles onto the five professional legs.
 Do not invent talks, jobs, trips, metrics, employers, clients, dates, or personal events.
 The professional milestones have no dates. Do not assign them to months.
 Do not name any insurance client or any client portal, product, or application name.

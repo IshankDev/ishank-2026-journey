@@ -1,0 +1,8 @@
+{
+  "generatedAt": null,
+  "model": null,
+  "source": "Google Gemini API",
+  "themes": [],
+  "months": [],
+  "_comment": "Filled by scripts/gemini-narrate.mjs. Empty until that script has been run with GEMINI_API_KEY."
+}

@@ -1,0 +1,224 @@
+{
+  "source": "data/professional-journey-2026.md",
+  "note": "Professional 2026 story provided by Ishank. No dates were given, so these milestones are grouped by leg, not by month.",
+  "opening": {
+    "kicker": "Professional journey · 2026",
+    "title": "Ishank's 2026",
+    "subtitle": "A year of technical growth, leadership, innovation, and stepping into solution architecture.",
+    "lead": "2026 has been a year of expanding technical expertise, taking greater ownership of projects, exploring practical applications of AI, mentoring and coordinating teams, and gradually transitioning towards a stronger Solution Architect and Technical Lead role."
+  },
+  "legs": [
+    {
+      "id": "foundation",
+      "index": 1,
+      "name": "Technical foundation",
+      "landmark": "The survey station",
+      "terrain": "Open desert flats",
+      "headline": "Strengthen the base",
+      "summary": "Built on 12+ years of software engineering, focusing on modern application development, enterprise architecture, and scalable solutions.",
+      "stops": [
+        {
+          "title": "Backend engineering",
+          "detail": "Node.js, Express.js, Kotlin, Ktor, REST APIs, GraphQL and MongoDB."
+        },
+        {
+          "title": "Frontend and mobile",
+          "detail": "React, React Native, Flutter and modern application architecture."
+        },
+        {
+          "title": "Cloud and DevOps",
+          "detail": "AWS Lambda, AWS Bedrock, CI/CD pipelines, GitLab and cloud-based integrations."
+        },
+        {
+          "title": "Enterprise architecture",
+          "detail": "System design, API integration, authentication, microservices and application modernization."
+        },
+        {
+          "title": "Low-code development",
+          "detail": "Unqork application development, reusable components, integrations and solution architecture."
+        }
+      ],
+      "close": "Strengthened understanding of designing solutions that balance maintainability, scalability, business requirements and delivery timelines."
+    },
+    {
+      "id": "ai",
+      "index": 2,
+      "name": "AI innovation",
+      "landmark": "The signal mast",
+      "terrain": "Scrub and rising ground",
+      "headline": "Put AI to practical work",
+      "summary": "AI was one of the biggest areas of professional development in 2026, focused on how AI could solve actual engineering and business problems.",
+      "stops": [
+        {
+          "title": "PAI – Pratham Artificial Intelligence",
+          "detail": "Contributed to an internal AI initiative making AI capabilities accessible within the organization: locally hosted LLMs through Ollama, document-based knowledge retrieval, a knowledge base from PDF and text documents, ChromaDB for vector storage and retrieval, Node.js and Python API integrations, token tracking, and multiple iterations and releases of the internal platform."
+        },
+        {
+          "title": "AI-assisted software development",
+          "detail": "Explored Cursor, Kiro, Claude and GitHub Copilot. Biggest learning: AI-generated code should not be treated as production-ready by default. Effective use requires structured prompts, clear engineering rules, human review, architectural understanding and proper validation."
+        },
+        {
+          "title": "Kiro hackathon and internal POC",
+          "detail": "Participated in the KIRO-based hackathon. Worked on internal Kiro proof-of-concept initiatives and achieved recognition as an internal POC winner."
+        },
+        {
+          "title": "AWS Bedrock",
+          "detail": "Explored AWS Bedrock and AI-powered application architectures."
+        },
+        {
+          "title": "AI Fortnight podcast",
+          "detail": "Participated in AI knowledge-sharing activities, including an AI Fortnight podcast discussing AI-powered IDEs and developer productivity."
+        }
+      ],
+      "close": "The work stayed practical: engineering problems and business problems, not demos for their own sake."
+    },
+    {
+      "id": "enterprise",
+      "index": 3,
+      "name": "Enterprise delivery and solution architecture",
+      "landmark": "The portal gate",
+      "terrain": "Foothills and cut stone",
+      "headline": "Own the delivery",
+      "summary": "Took on greater responsibility as a Solution Architect and Team Lead, particularly in the enterprise insurance technology domain: understanding complex business requirements, analyzing existing systems, translating functional requirements into technical solutions, coordinating development and managing delivery dependencies.",
+      "stops": [
+        {
+          "title": "Enterprise insurance portal modernization",
+          "detail": "Multiple enterprise insurance portal initiatives for an enterprise insurance client: business requirement analysis, source-code analysis, functional documentation, API understanding and low-code application development."
+        },
+        {
+          "title": "Portal Facturación – Billing Portal",
+          "detail": "Took ownership of the portal's UI implementation. Coordinated with developers and UI designers. Completed the UI implementation within the planned timeline. Presented the completed implementation to stakeholders. Managed dependencies related to email, SSO, CAPTCHA and external APIs using mock data."
+        },
+        {
+          "title": "Customer Self-Service and other insurance portals",
+          "detail": "Functional and technical documentation. Analyzed existing portal implementations and APIs. Supported an initiative to consolidate multiple existing portals into a smaller number of unified platforms. Took ownership of Customer Self-Service-related analysis. Progressed into analysis and prompt creation for multiple insurance portals, including medical, advisor and claims-related applications."
+        },
+        {
+          "title": "Enterprise motor insurance application",
+          "detail": "Technical improvements and integration. Migrated email functionality from Gmail to SendGrid. Improved the existing email implementation, worked on server-side modules, offer-summary functionality using case record identification, offer-contract-related functionality, and validated email integration while investigating delivery dependencies."
+        }
+      ],
+      "close": "The work moved from individual features toward complete solutions, requirements, and delivery dependencies."
+    },
+    {
+      "id": "leadership",
+      "index": 4,
+      "name": "Leadership",
+      "landmark": "The ridge camp",
+      "terrain": "High ridge",
+      "headline": "Lead the work, not only the code",
+      "summary": "Became more conscious of communication, documentation and stakeholder alignment.",
+      "stops": [
+        {
+          "title": "Ownership",
+          "detail": "Taking ownership of technical deliverables and breaking down complex requirements."
+        },
+        {
+          "title": "Coordination",
+          "detail": "Coordinating developers, designers, business analysts and project stakeholders."
+        },
+        {
+          "title": "Requirements",
+          "detail": "Participating in requirement discussions and identifying gaps in BRDs and API documentation."
+        },
+        {
+          "title": "Dependencies",
+          "detail": "Communicating technical dependencies and implementation challenges."
+        },
+        {
+          "title": "Knowledge transfer",
+          "detail": "Supporting knowledge transfer and helping team members understand application requirements."
+        },
+        {
+          "title": "Approach before implementation",
+          "detail": "Evaluating technical approaches before development rather than directly jumping into implementation."
+        },
+        {
+          "title": "Competing priorities",
+          "detail": "Managing competing priorities across multiple enterprise portal initiatives."
+        }
+      ],
+      "close": "Leadership showed up as ownership, coordination, and clearer technical decisions."
+    },
+    {
+      "id": "learning",
+      "index": 5,
+      "name": "Continuous learning",
+      "landmark": "The high observatory",
+      "terrain": "Mountain pass",
+      "headline": "Keep the study going",
+      "summary": "Explored how structured development processes, specifications and documentation improve collaboration between developers and AI-powered engineering tools.",
+      "stops": [
+        {
+          "title": "Architecture",
+          "detail": "Enterprise solution architecture and system design."
+        },
+        {
+          "title": "Domain",
+          "detail": "Insurance domain knowledge and InsurTech workflows."
+        },
+        {
+          "title": "Cloud",
+          "detail": "AWS services, particularly Lambda and Bedrock."
+        },
+        {
+          "title": "Generative AI",
+          "detail": "Generative AI, LLMs, RAG and agent-based architectures."
+        },
+        {
+          "title": "MCP",
+          "detail": "Model Context Protocol (MCP) and AI integrations."
+        },
+        {
+          "title": "AI-assisted workflows",
+          "detail": "AI-assisted software development workflows."
+        },
+        {
+          "title": "Modern apps",
+          "detail": "Modern backend and mobile application development."
+        },
+        {
+          "title": "Documentation",
+          "detail": "Technical documentation and architecture-driven development."
+        }
+      ],
+      "close": "Learning stayed tied to delivery: architecture, domain, AI, and the documents that hold a team together."
+    }
+  ],
+  "takeaways": [
+    {
+      "area": "Technical expertise",
+      "growth": "Expanded across cloud, AI, mobile and enterprise technologies."
+    },
+    {
+      "area": "AI adoption",
+      "growth": "Moved from experimenting with AI to exploring practical engineering applications."
+    },
+    {
+      "area": "Leadership",
+      "growth": "Took greater ownership of teams, deliverables and technical decisions."
+    },
+    {
+      "area": "Architecture",
+      "growth": "Developed a stronger focus on system design and end-to-end solutions."
+    },
+    {
+      "area": "Business understanding",
+      "growth": "Improved understanding of insurance workflows and enterprise requirements."
+    },
+    {
+      "area": "Collaboration",
+      "growth": "Worked more closely with stakeholders, designers, developers and business analysts."
+    },
+    {
+      "area": "Problem-solving",
+      "growth": "Focused more on understanding the actual problem before choosing a technical solution."
+    }
+  ],
+  "accelerator": {
+    "title": "AI as an engineering accelerator, not a replacement",
+    "body": "I increasingly see AI as an engineering accelerator rather than a replacement for engineering knowledge. The ability to ask the right questions, understand generated solutions, validate outcomes and make informed technical decisions remains essential."
+  },
+  "reflection": "2026 was not just about learning new technologies or completing development tasks. It was about changing the way I approach engineering, problem-solving and professional responsibilities. I started looking beyond individual features and implementations and focused more on complete solutions, business requirements, system architecture and team ownership.",
+  "closingLine": "2026 was the year I strengthened my transition from being an experienced software engineer to becoming a more architecture-driven technical leader, combining enterprise solution delivery, AI innovation, technical ownership and continuous learning."
+}

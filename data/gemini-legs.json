@@ -1,0 +1,7 @@
+{
+  "generatedAt": null,
+  "model": null,
+  "source": "Google Gemini API",
+  "mappings": [],
+  "_comment": "Filled by scripts/gemini-narrate.mjs. Maps published posts to the five professional legs."
+}

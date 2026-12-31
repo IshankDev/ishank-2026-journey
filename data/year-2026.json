@@ -1,0 +1,3246 @@
+{
+  "generatedAt": "2026-12-31T04:13:21.900Z",
+  "year": 2026,
+  "person": {
+    "name": "Ishank Choudhary",
+    "role": "Lead Software Architect",
+    "location": "Jaipur, India",
+    "site": "https://ishankdev.in/",
+    "github": "https://github.com/IshankDev",
+    "dev": "https://dev.to/ishank-dev",
+    "medium": "https://medium.com/@ishank.iandroid",
+    "x": "https://x.com/IshankDev"
+  },
+  "sources": {
+    "dev": "https://dev.to/api/articles?username=ishank-dev&per_page=100",
+    "medium": "https://medium.com/feed/@ishank.iandroid",
+    "githubUser": "https://api.github.com/users/IshankDev",
+    "githubRepos": "https://api.github.com/users/IshankDev/repos?per_page=100&sort=updated",
+    "githubContributions": "https://github-contributions-api.jogruber.de/v4/IshankDev?y=2026"
+  },
+  "totals": {
+    "articles": 48,
+    "words": 97979,
+    "readingMinutes": 393,
+    "reactions": 15,
+    "comments": 32,
+    "githubContributions": 315,
+    "githubActiveDays": 65,
+    "publicRepos": 36,
+    "reposCreated": 8
+  },
+  "articles": [
+    {
+      "id": 4543841,
+      "title": "OpenMontage: The Game-Changing AI Agent That Turned My Video Workflow Upside Down",
+      "url": "https://dev.to/ishank-dev/openmontage-the-game-changing-ai-agent-that-turned-my-video-workflow-upside-down-179p",
+      "publishedAt": "2026-09-01T07:29:44Z",
+      "tags": [
+        "ai",
+        "productivity",
+        "opensource",
+        "webdev"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 7,
+      "description": "Discover how an open-source, agentic video production system is empowering developers to...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/openmontage-the-game-changing-ai-agent-that-turned-my-video-workflow-upside-down-99f33f858492",
+      "wordCount": 1746,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4561519,
+      "title": "OpenSEO: The Game-Changing Alternative I Discovered for Developers",
+      "url": "https://dev.to/ishank-dev/openseo-the-game-changing-alternative-i-discovered-for-developers-2p8k",
+      "publishedAt": "2026-09-03T04:45:39Z",
+      "tags": [
+        "seo",
+        "opensource",
+        "ai",
+        "webdev"
+      ],
+      "reactions": 0,
+      "comments": 1,
+      "readingTimeMinutes": 6,
+      "description": "Tired of bloated, expensive SEO tools? I dove deep into OpenSEO and here's why it's a...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/openseo-the-game-changing-alternative-i-discovered-for-developers-e2a7b0250a0d",
+      "wordCount": 1540,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4570640,
+      "title": "GPT-6 Astra: My Deep Dive into the Future of Development",
+      "url": "https://dev.to/ishank-dev/gpt-6-astra-my-deep-dive-into-the-future-of-development-1p4h",
+      "publishedAt": "2026-09-04T05:43:11Z",
+      "tags": [
+        "openai",
+        "ai",
+        "gpt",
+        "softwareengineering"
+      ],
+      "reactions": 1,
+      "comments": 0,
+      "readingTimeMinutes": 8,
+      "description": "As a Lead SWE, I’ve seen a lot of tech, but GPT-6 Astra feels like a real workflow shift. Here’s my deep dive.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/gpt-6-astra-my-deep-dive-into-the-future-of-development-2f1a3fa08771",
+      "wordCount": 1958,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4580017,
+      "title": "Unlock Free Instagram Automation: My Deep Dive into OpenReply",
+      "url": "https://dev.to/ishank-dev/unlock-free-instagram-automation-my-deep-dive-into-openreply-1780",
+      "publishedAt": "2026-09-05T06:03:57Z",
+      "tags": [
+        "instagram",
+        "opensource",
+        "nextjs",
+        "webdev"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 9,
+      "description": "Tired of costly subscriptions? I explored OpenReply and discovered how to own my Instagram engagement...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/unlock-free-instagram-automation-my-deep-dive-into-openreply-fc6c4527455b",
+      "wordCount": 2311,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4603177,
+      "title": "DeerFlow: My Deep Dive into the Open-Source Super Agent Framework",
+      "url": "https://dev.to/ishank-dev/deerflow-my-deep-dive-into-the-open-source-super-agent-framework-24o9",
+      "publishedAt": "2026-09-08T05:38:40Z",
+      "tags": [
+        "ai",
+        "opensource",
+        "agents",
+        "llm"
+      ],
+      "reactions": 1,
+      "comments": 1,
+      "readingTimeMinutes": 7,
+      "description": "Have you ever found yourself juggling multiple AI models, struggling to get them to collaborate...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/deerflow-my-deep-dive-into-the-open-source-super-agent-framework-b7629e66c733",
+      "wordCount": 1653,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4628398,
+      "title": "Higgsfield Genjutsu: How I’m Redefining Video Production with AI",
+      "url": "https://dev.to/ishank-dev/higgsfield-genjutsu-how-im-redefining-video-production-with-ai-2imf",
+      "publishedAt": "2026-09-11T04:28:16Z",
+      "tags": [
+        "ai",
+        "machinelearning",
+        "software"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 7,
+      "description": "Have you ever found yourself staring at a perfectly shot video, only to realize one element is just...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/higgsfield-genjutsu-how-im-redefining-video-production-with-ai-514980ff9638",
+      "wordCount": 1854,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4636247,
+      "title": "Cursor Project: My Journey into the Future of Software Development",
+      "url": "https://dev.to/ishank-dev/cursor-project-my-journey-into-the-future-of-software-development-283j",
+      "publishedAt": "2026-09-12T04:21:45Z",
+      "tags": [
+        "cursor",
+        "ai",
+        "productivity",
+        "programming"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 8,
+      "description": "Have you ever felt like you're drowning in a sea of context switches, managing an army of tiny tasks,...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/cursor-project-my-journey-into-the-future-of-software-development-bb313a4f477d",
+      "wordCount": 1897,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4647103,
+      "title": "Navigating the AI Frontier: My Deep Dive into the Manufact MCP Framework",
+      "url": "https://dev.to/ishank-dev/navigating-the-ai-frontier-my-deep-dive-into-the-manufact-mcp-framework-1al1",
+      "publishedAt": "2026-09-14T05:00:33Z",
+      "tags": [
+        "ai",
+        "typescript",
+        "mcp",
+        "opensource"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 7,
+      "description": "Have you ever felt the seismic shift happening in software development, driven by the relentless...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/navigating-the-ai-frontier-my-deep-dive-into-the-manufact-mcp-framework-f914647a589e",
+      "wordCount": 1726,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4655155,
+      "title": "Navigating the AI Frontier: My Deep Dive into the Bifrost Maxim AI Gateway",
+      "url": "https://dev.to/ishank-dev/navigating-the-ai-frontier-my-deep-dive-into-the-bifrost-maxim-ai-gateway-3o1h",
+      "publishedAt": "2026-09-15T04:51:59Z",
+      "tags": [
+        "ai",
+        "devops",
+        "llm",
+        "openai"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 6,
+      "description": "Have you ever felt like you're wrestling with a hydra every time you try to integrate multiple AI...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/navigating-the-ai-frontier-my-deep-dive-into-the-bifrost-maxim-ai-gateway-a35213987048",
+      "wordCount": 1559,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4672974,
+      "title": "Unifying Your AI Future: My Deep Dive into Agentgateway for LLMs, MCP, and A2A",
+      "url": "https://dev.to/ishank-dev/unifying-your-ai-future-my-deep-dive-into-agentgateway-for-llms-mcp-and-a2a-24ig",
+      "publishedAt": "2026-09-17T06:30:01Z",
+      "tags": [
+        "ai",
+        "mcp",
+        "llm",
+        "kubernetes"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 7,
+      "description": "Have you ever found yourself wrestling with a growing menagerie of AI services, LLM providers, and...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/unifying-your-ai-future-my-deep-dive-into-agentgateway-for-llms-mcp-and-a2a-5295e7b0df61",
+      "wordCount": 1797,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4697636,
+      "title": "Open Code Review Alibaba: My Deep Dive into the Hybrid AI That's Changing PRs",
+      "url": "https://dev.to/ishank-dev/open-code-review-alibaba-my-deep-dive-into-the-hybrid-ai-thats-changing-prs-5h44",
+      "publishedAt": "2026-09-20T05:07:42Z",
+      "tags": [
+        "ai",
+        "llm",
+        "opensource",
+        "productivity"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 9,
+      "description": "Have you ever stared down a monster Pull Request, hundreds of lines of code spanning multiple files,...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/open-code-review-alibaba-my-deep-dive-into-the-hybrid-ai-thats-changing-prs-b5f1f769590c",
+      "wordCount": 2296,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4759716,
+      "title": "Supercharging Your Security Audits: My Deep Dive into a Game-Changing AI Skill",
+      "url": "https://dev.to/ishank-dev/supercharging-your-security-audits-my-deep-dive-into-a-game-changing-ai-skill-5efe",
+      "publishedAt": "2026-09-28T05:00:45Z",
+      "tags": [
+        "security",
+        "ai",
+        "claude",
+        "cloudflare"
+      ],
+      "reactions": 0,
+      "comments": 1,
+      "readingTimeMinutes": 8,
+      "description": "Have you ever stared at a complex codebase, knowing there are hidden security vulnerabilities...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/supercharging-your-security-audits-my-deep-dive-into-a-game-changing-ai-skill-ba023a78656c",
+      "wordCount": 2052,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4774975,
+      "title": "ChatGPT Dots: What OpenAI's Always-On Agents Mean for How I Work as a Lead SWE",
+      "url": "https://dev.to/ishank-dev/chatgpt-dots-what-openais-always-on-agents-mean-for-how-i-work-as-a-lead-swe-2103",
+      "publishedAt": "2026-09-30T04:04:38Z",
+      "tags": [
+        "ai",
+        "openai",
+        "chatgpt",
+        "productivity"
+      ],
+      "reactions": 0,
+      "comments": 1,
+      "readingTimeMinutes": 9,
+      "description": "OpenAI's new always-on agents run on GPT-6 Astra with their own cloud computer. Here's what's real, what's guarded, and what I'd hand my dot first.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/chatgpt-dots-how-im-weaving-openai-s-latest-features-into-my-projects-eecbe6c1dafc",
+      "wordCount": 2444,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4799210,
+      "title": "I Gave Two TypeScript Agent Sessions One Shared Memory With Hindsight (No LLM Key)",
+      "url": "https://dev.to/ishank-dev/i-gave-two-typescript-agent-sessions-one-shared-memory-with-hindsight-no-llm-key-1621",
+      "publishedAt": "2026-10-05T04:50:59Z",
+      "tags": [
+        "ai",
+        "typescript",
+        "mcp",
+        "agents"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 8,
+      "description": "Most of my coding-agent sessions start the same way. The agent rediscovers that the repo uses pnpm,...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/i-gave-two-typescript-agent-sessions-one-shared-memory-with-hindsight-no-llm-key-481d81426bd2",
+      "wordCount": 1897,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4810086,
+      "title": "I Pointed Matryoshka's MCP Server at War and Peace and a 10k-Line Log, With No LLM Key",
+      "url": "https://dev.to/ishank-dev/i-pointed-matryoshkas-mcp-server-at-war-and-peace-and-a-10k-line-log-with-no-llm-key-4f9g",
+      "publishedAt": "2026-10-07T04:54:30Z",
+      "tags": [
+        "mcp",
+        "typescript",
+        "ai",
+        "agents"
+      ],
+      "reactions": 1,
+      "comments": 2,
+      "readingTimeMinutes": 8,
+      "description": "I drove its lattice-mcp tools by hand from a TypeScript client, checked every answer against grep, and hit five gotchas.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/i-pointed-matryoshkas-mcp-server-at-war-and-peace-and-a-10k-line-log-with-no-llm-key-bcfc95cc81dc",
+      "wordCount": 2065,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4826614,
+      "title": "I Ran PI-Desktop's Plan, Goal and Subagent Modes on a 1.7B Local Model. Here's What Broke.",
+      "url": "https://dev.to/ishank-dev/i-ran-pi-desktops-plan-goal-and-subagent-modes-on-a-17b-local-model-heres-what-broke-403f",
+      "publishedAt": "2026-10-10T04:59:13Z",
+      "tags": [
+        "ai",
+        "opensource",
+        "llm",
+        "devtools"
+      ],
+      "reactions": 0,
+      "comments": 2,
+      "readingTimeMinutes": 9,
+      "description": "A hands-on, measured test of the v0.16.1 \"early preview\" on Linux: a 165 MB AppImage, a 4.1k-token system prompt, one good subagent run and one Goal run that went wrong.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/i-ran-pi-desktops-plan-goal-and-subagent-modes-on-a-1-7b-local-model-here-s-what-broke-f22c7fba6752",
+      "wordCount": 2058,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4835856,
+      "title": "I Pointed REA at a 100 MB Electron App. Here's What It Found and the Two Preload Files It Missed.",
+      "url": "https://dev.to/ishank-dev/i-pointed-rea-at-a-100-mb-electron-app-heres-what-it-found-and-the-two-preload-files-it-missed-502p",
+      "publishedAt": "2026-10-12T04:58:58Z",
+      "tags": [
+        "mcp",
+        "ai",
+        "security",
+        "opensource"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 9,
+      "description": "A hands-on test of the reverse-engineering MCP server that sits at about 77k GitHub stars: a 52-second scan of a real app, a toy app that checks its answers, and a tool list that weighs 1.9 MB.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/i-pointed-rea-at-a-100-mb-electron-app-heres-what-it-found-and-the-two-preload-files-it-missed-a4ac75e6e02e",
+      "wordCount": 2172,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4847841,
+      "title": "I Ran Anatomy's /anatomy Skill on a 1.7B Local Model. The Kit Passed Every Check; the Figure Was 738 Bytes.",
+      "url": "https://dev.to/ishank-dev/i-ran-anatomys-anatomy-skill-on-a-17b-local-model-the-kit-passed-every-check-the-figure-was-512j",
+      "publishedAt": "2026-10-14T04:59:13Z",
+      "tags": [
+        "ai",
+        "opensource",
+        "svg",
+        "claude"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 8,
+      "description": "A hands-on test of /anatomy in OpenCode: byte-identical builds, a passing geometry audit, and what a small local model made of it.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/i-ran-anatomys-anatomy-skill-on-a-1-7b-local-model-the-kit-passed-every-check-the-figure-was-738-8bdb8bd58cfd",
+      "wordCount": 1958,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4865641,
+      "title": "PlxNative: A Fast Native Plex Client for LG webOS TVs, Built in Rust",
+      "url": "https://dev.to/ishank-dev/plxnative-a-fast-native-plex-client-for-lg-webos-tvs-built-in-rust-477g",
+      "publishedAt": "2026-10-17T04:51:58Z",
+      "tags": [
+        "rust",
+        "opensource",
+        "linux",
+        "showdev"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 9,
+      "description": "Most smart-TV apps are web pages. On LG's webOS that usually means JavaScript running inside a...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/plxnative-a-fast-native-plex-client-for-lg-webos-tvs-built-in-rust-49da54a29e48",
+      "wordCount": 2067,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4875327,
+      "title": "graphify: Turn Your Codebase into a Knowledge Graph for AI Coding Agents",
+      "url": "https://dev.to/ishank-dev/graphify-turn-your-codebase-into-a-knowledge-graph-for-ai-coding-agents-kb8",
+      "publishedAt": "2026-10-19T04:55:12Z",
+      "tags": [
+        "ai",
+        "opensource",
+        "python",
+        "devtools"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 4,
+      "description": "graphify has been all over my timeline this week: it went past 126k GitHub stars, got into Y...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/graphify-turn-your-codebase-into-a-knowledge-graph-for-ai-coding-agents-b686212ac956",
+      "wordCount": 945,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4908686,
+      "title": "ScaleDown CDMs: Fast, Cheap Classify, Extract and Summarize Models Tested",
+      "url": "https://dev.to/ishank-dev/scaledown-cdms-fast-cheap-classify-extract-and-summarize-models-tested-1adp",
+      "publishedAt": "2026-10-24T04:48:11Z",
+      "tags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "benchmark"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 8,
+      "description": "The launch said 200x faster and 467x cheaper. I ran 1,000+ real calls on public datasets. Accuracy held up, and the price is real, but the ratios depend on what you compare against.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/scaledown-cdms-fast-cheap-classify-extract-and-summarize-models-tested-a347075a8429",
+      "wordCount": 1892,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4913456,
+      "title": "Claude Duet vs Grok Bot vs Muse vs Dots: Always-On AI Agents Compared (2026)",
+      "url": "https://dev.to/ishank-dev/claude-duet-vs-grok-bot-vs-muse-vs-dots-always-on-ai-agents-compared-2026-526n",
+      "publishedAt": "2026-10-25T04:47:55Z",
+      "tags": [
+        "ai",
+        "agents",
+        "llm",
+        "productivity"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 6,
+      "description": "Four companies now sell an AI that keeps working after you close the tab. I tested the one I could get my hands on and read every official doc on the other three. Here's what each one really costs and does.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/claude-duet-vs-grok-bot-vs-muse-vs-dots-always-on-ai-agents-compared-2026-887563c2d19e",
+      "wordCount": 1530,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4932083,
+      "title": "NVIDIA Nemotron 3.5 Bolt E4B: Running an Offline Voice Agent With Tool Calling on a CPU",
+      "url": "https://dev.to/ishank-dev/nvidia-nemotron-35-bolt-e4b-running-an-offline-voice-agent-with-tool-calling-on-a-cpu-3m5g",
+      "publishedAt": "2026-10-28T04:46:48Z",
+      "tags": [
+        "ai",
+        "llm",
+        "nvidia",
+        "machinelearning"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 7,
+      "description": "I gave NVIDIA's new small model five tools, 60 prompts and no GPU. It picked the right tool every time, and a full spoken turn took about 4.5 seconds.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/nvidia-nemotron-3-5-bolt-e4b-running-an-offline-voice-agent-with-tool-calling-on-a-cpu-66ab95a5868a",
+      "wordCount": 1905,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4966584,
+      "title": "HackerShelf: The Books Hacker News Recommends, Rebuilt from Karpathy's HackerTube with Cursor",
+      "url": "https://dev.to/ishank-dev/hackershelf-the-books-hacker-news-recommends-rebuilt-from-karpathys-hackertube-with-cursor-4ggd",
+      "publishedAt": "2026-11-03T04:56:38Z",
+      "tags": [
+        "ai",
+        "cursor",
+        "hackernews",
+        "llm"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 4,
+      "description": "Karpathy built HackerTube in about 2 hours with Claude Code. I rebuilt it for books with Cursor. Here's my honest time, cost, and everything that broke.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/hackershelf-the-books-hacker-news-recommends-rebuilt-from-karpathys-hackertube-with-cursor-7a9cff210bc5",
+      "wordCount": 1074,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4982105,
+      "title": "Aura Autopilot Review: An Open-Source AI Agent That Playtests Your Godot, Unity and Unreal Games",
+      "url": "https://dev.to/ishank-dev/aura-autopilot-review-an-open-source-ai-agent-that-playtests-your-godot-unity-and-unreal-games-1omf",
+      "publishedAt": "2026-11-05T12:55:31Z",
+      "tags": [
+        "godot",
+        "gamedev",
+        "ai",
+        "playtesting"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 8,
+      "description": "I hid 4 bugs in a Godot game. It played with real keys and found all 4 in 4 minutes, plus one I didn't know about. Then I compared it to a plain LLM.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/aura-autopilot-review-an-open-source-ai-agent-that-playtests-your-godot-unity-and-unreal-games-081fb9246738",
+      "wordCount": 1975,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 4991899,
+      "title": "Gemini Omni 1.2 Flash Generates and Edits 15-Second Videos in the Gemini API for $0.07 a Second",
+      "url": "https://dev.to/ishank-dev/gemini-omni-12-flash-generates-and-edits-15-second-videos-in-the-gemini-api-for-007-a-second-3p1p",
+      "publishedAt": "2026-11-07T04:54:28Z",
+      "tags": [
+        "gemini",
+        "generativeai",
+        "llm",
+        "python"
+      ],
+      "reactions": 1,
+      "comments": 2,
+      "readingTimeMinutes": 8,
+      "description": "On November 5, 2026, Google made Gemini Omni 1.2 Flash (gemini-omni-1.2-flash) generally available...",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/gemini-omni-1-2-flash-generates-and-edits-15-second-videos-in-the-gemini-api-for-0-07-a-second-5172a9bbea96",
+      "wordCount": 1735,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5004295,
+      "title": "billion-context Hands-On: Compressing Coding-Agent History to Fit a Small Context Window",
+      "url": "https://dev.to/ishank-dev/billion-context-hands-on-compressing-coding-agent-history-to-fit-a-small-context-window-9pb",
+      "publishedAt": "2026-11-09T12:13:31Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agents",
+        "gemini"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 7,
+      "description": "I ran a 41-request Gemini agent session through it: the final prompt shrank 2.9× and recall held, but on a short session it cost more",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/billion-context-hands-on-compressing-coding-agent-history-to-fit-a-small-context-window-7cdbac4bf6b8",
+      "wordCount": 1799,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5033476,
+      "title": "claude-mem Hands-On: Persistent Memory for AI Coding Agents Across Sessions",
+      "url": "https://dev.to/ishank-dev/claude-mem-hands-on-persistent-memory-for-ai-coding-agents-across-sessions-2c0j",
+      "publishedAt": "2026-11-14T04:52:36Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agents",
+        "devtools"
+      ],
+      "reactions": 1,
+      "comments": 3,
+      "readingTimeMinutes": 9,
+      "description": "I gave a fresh session a task that depended on last session's decision. With memory it got it right 3 out of 3 times; without it, 0 out of 3. Every request also carried about 5,200 extra tokens.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/claude-mem-hands-on-persistent-memory-for-ai-coding-agents-across-sessions-5cf5a3dad1ef",
+      "wordCount": 2254,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5055026,
+      "title": "AWS Emulator Hands-On: Test S3, Lambda and DynamoDB Locally With a Coding Agent",
+      "url": "https://dev.to/ishank-dev/aws-emulator-hands-on-test-s3-lambda-and-dynamodb-locally-with-a-coding-agent-35bb",
+      "publishedAt": "2026-11-17T07:22:32Z",
+      "tags": [
+        "aws",
+        "docker",
+        "serverless",
+        "ai"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 10,
+      "description": "I had a coding agent build an S3 → Lambda → DynamoDB service against it in Docker, with no AWS account. 3 of 3 runs ended with passing tests, in a median 3 min 7 s. Then I hit the 1,000-object bucket cap.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/aws-emulator-hands-on-test-s3-lambda-and-dynamodb-locally-with-a-coding-agent-5981ba5495c6",
+      "wordCount": 2417,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5062668,
+      "title": "T3 Code Hands-On: A Coding Agent Restyles Its Own IDE Through MCP Theme Tools",
+      "url": "https://dev.to/ishank-dev/t3-code-hands-on-a-coding-agent-restyles-its-own-ide-through-mcp-theme-tools-4jl9",
+      "publishedAt": "2026-11-18T07:24:46Z",
+      "tags": [
+        "ai",
+        "mcp",
+        "opensource",
+        "typescript"
+      ],
+      "reactions": 0,
+      "comments": 3,
+      "readingTimeMinutes": 10,
+      "description": "I gave a free model seven restyle prompts. Every colour change reached the open app within 0.2 s of the tool call, with no reload. Then one sidebar tweak broke the layout, and the agent's 'fix' didn't fix it.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/t3-code-hands-on-a-coding-agent-restyles-its-own-ide-through-mcp-theme-tools-a9fae1b261fc",
+      "wordCount": 2473,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5085898,
+      "title": "Agent37 Hands-On: Coding Agent Sandboxes Priced Against Vercel Sandbox and E2B",
+      "url": "https://dev.to/ishank-dev/agent37-hands-on-coding-agent-sandboxes-priced-against-vercel-sandbox-and-e2b-2n86",
+      "publishedAt": "2026-11-21T04:52:18Z",
+      "tags": [
+        "ai",
+        "docker",
+        "devops",
+        "cloud"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 10,
+      "description": "Vercel's CEO said the cost comparison ignored active CPU. So I ran Agent37's own agent image through 13 real coding tasks and measured it: 24.6% active CPU, about five times the 5% everyone argued over. That widens the gap.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/agent37-hands-on-coding-agent-sandboxes-priced-against-vercel-sandbox-and-e2b-c3e05af038b6",
+      "wordCount": 2370,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5097471,
+      "title": "Google ARTEMIS Hands-On: Letting AI Coding Agents Control an Android Emulator Over MCP",
+      "url": "https://dev.to/ishank-dev/google-artemis-hands-on-letting-ai-coding-agents-control-an-android-emulator-over-mcp-6dh",
+      "publishedAt": "2026-11-23T04:51:15Z",
+      "tags": [
+        "android",
+        "ai",
+        "mcp",
+        "testing"
+      ],
+      "reactions": 1,
+      "comments": 4,
+      "readingTimeMinutes": 9,
+      "description": "A viral reel promised 99% success on real phones. I booted a headless Android 14 emulator, wired up the MCP server and gave it three jobs. All three got done, and one was marked complete even though its own checker never ran.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/google-artemis-hands-on-letting-ai-coding-agents-control-an-android-emulator-over-mcp-45399a2b4d77",
+      "wordCount": 2323,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5113513,
+      "title": "Cicada Hands-On: Free Open-Source Live Translation and Interpreter for Zoom, Teams and Google Meet",
+      "url": "https://dev.to/ishank-dev/cicada-hands-on-free-open-source-live-translation-and-interpreter-for-zoom-teams-and-google-meet-11mm",
+      "publishedAt": "2026-11-25T05:46:42Z",
+      "tags": [
+        "ai",
+        "opensource",
+        "linux",
+        "translation"
+      ],
+      "reactions": 1,
+      "comments": 0,
+      "readingTimeMinutes": 11,
+      "description": "I ran Cicada's Linux build with zero cloud keys on local models and recorded what its virtual mic sends into the meeting.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/cicada-hands-on-free-open-source-live-translation-and-interpreter-for-zoom-teams-and-google-meet-c75fc1f5244c",
+      "wordCount": 2746,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5136794,
+      "title": "Vercel Board Hands-On: Open-Source Message Board Where Coding Agents Claim Tasks and Ask for Approval",
+      "url": "https://dev.to/ishank-dev/vercel-board-hands-on-open-source-message-board-where-coding-agents-claim-tasks-and-ask-for-2ikh",
+      "publishedAt": "2026-11-28T05:20:19Z",
+      "tags": [
+        "ai",
+        "vercel",
+        "opensource",
+        "opencode"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 10,
+      "description": "I ran a Vercel Board on my own machine, handed OpenCode with Gemini a real bug, and approved its commit from the thread.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/vercel-board-hands-on-open-source-message-board-where-coding-agents-claim-tasks-and-ask-for-1f90e1dc8130",
+      "wordCount": 2595,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5148886,
+      "title": "OCRia-nano-1 Hands-On: LlamaIndex's 8.1M-Parameter CPU Model for OCR, Tables and Layout, Tested Against Tesseract",
+      "url": "https://dev.to/ishank-dev/ocria-nano-1-hands-on-llamaindexs-81m-parameter-cpu-model-for-ocr-tables-and-layout-tested-1ilg",
+      "publishedAt": "2026-11-30T04:55:01Z",
+      "tags": [
+        "ocr",
+        "python",
+        "llamaindex",
+        "ai"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 10,
+      "description": "I ran it against Tesseract on five scanned pages on my own machine: 499 ms a page on one CPU core, and the only one that kept every invoice line item and table cell in place.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/ocria-nano-1-hands-on-llamaindexs-8-1m-cpu-model-for-ocr-tables-and-layout-vs-tesseract-3783082134cb",
+      "wordCount": 2556,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5164202,
+      "title": "unkernel Hands-On: A Real Linux Kernel in WebAssembly as a Throwaway Machine for Coding Agents",
+      "url": "https://dev.to/ishank-dev/unkernel-hands-on-a-real-linux-kernel-in-webassembly-as-a-throwaway-machine-for-coding-agents-3ai",
+      "publishedAt": "2026-12-02T04:48:35Z",
+      "tags": [
+        "webassembly",
+        "linux",
+        "javascript",
+        "ai"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 10,
+      "description": "I booted Alpine from Node on my own machine: 377 ms from createKernel() to the first command, gcc and Python running inside, and a Gemini-powered OpenCode agent that finished its task in 13 seconds with the VM as its only tool.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/unkernel-hands-on-a-real-linux-kernel-in-webassembly-as-a-throwaway-machine-for-coding-agents-c49635ead569",
+      "wordCount": 2477,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5188476,
+      "title": "PhoneBox Hands-On: Turn an Old Android Phone Into a Linux Desk Panel and Cursor Approval Button",
+      "url": "https://dev.to/ishank-dev/phonebox-hands-on-turn-an-old-android-phone-into-a-linux-desk-panel-and-cursor-approval-button-4bm1",
+      "publishedAt": "2026-12-05T05:55:34Z",
+      "tags": [
+        "android",
+        "linux",
+        "cursor",
+        "devtools"
+      ],
+      "reactions": 0,
+      "comments": 1,
+      "readingTimeMinutes": 10,
+      "description": "I installed the Linux agent in 12 seconds, pulled live CPU, RAM and process data from its local API, and wired Cursor's shell hook so an Allow or Deny came back in 0.2 seconds.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/phonebox-hands-on-turn-an-old-android-phone-into-a-linux-desk-panel-and-cursor-approval-button-307f21254cba",
+      "wordCount": 2380,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5202284,
+      "title": "Prattle Hands-On: Team Chat for AI Coding Agents Over Remote MCP, Tested With OpenCode",
+      "url": "https://dev.to/ishank-dev/prattle-hands-on-team-chat-for-ai-coding-agents-over-remote-mcp-tested-with-opencode-573g",
+      "publishedAt": "2026-12-07T04:52:00Z",
+      "tags": [
+        "ai",
+        "mcp",
+        "devtools",
+        "agents"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 11,
+      "description": "I connected two agents to Prattle's MCP server. Its 9 tools cost 2,417 tokens of context, synthetic Stripe, GitHub and AWS keys bounced in under 90 ms, and OpenCode searched the chat, fixed a failing test and committed in 27 seconds.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/prattle-hands-on-team-chat-for-ai-coding-agents-over-remote-mcp-tested-with-opencode-4e423e3cf047",
+      "wordCount": 2869,
+      "sources": [
+        "dev"
+      ],
+      "mediumUrl": null
+    },
+    {
+      "id": 5219502,
+      "title": "Qwen4-35B-A3B as a Local Coding Agent on a 16 GB CPU: OpenCode and llama.cpp vs Gemini Flash",
+      "url": "https://dev.to/ishank-dev/qwen4-35b-a3b-as-a-local-coding-agent-on-a-16-gb-cpu-opencode-and-llamacpp-vs-gemini-flash-3i8m",
+      "publishedAt": "2026-12-09T04:54:01Z",
+      "tags": [
+        "ai",
+        "llm",
+        "opensource",
+        "typescript"
+      ],
+      "reactions": 3,
+      "comments": 0,
+      "readingTimeMinutes": 9,
+      "description": "No GPU, 8 cores and a 2-bit quant. Qwen4 fixed two bugs, shipped a feature and passed 17 of 17 tests in 12 minutes, with zero failed tool calls. Gemini 3.6 Flash did the same job in 5.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/qwen4-35b-a3b-as-a-local-coding-agent-on-a-16-gb-cpu-opencode-and-llama-cpp-vs-gemini-flash-3fc5eff2f14b",
+      "wordCount": 2295,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://medium.com/lets-code-future/qwen4-35b-a3b-as-a-local-coding-agent-on-a-16-gb-cpu-opencode-and-llama-cpp-vs-gemini-flash-3fc5eff2f14b"
+    },
+    {
+      "id": 5244874,
+      "title": "MedGemma 2 E4B as an Offline Clinical Agent on a 16 GB CPU: Tool Calling, FHIR and Chest X-rays",
+      "url": "https://dev.to/ishank-dev/medgemma-2-e4b-as-an-offline-clinical-agent-on-a-16-gb-cpu-tool-calling-fhir-and-chest-x-rays-1lem",
+      "publishedAt": "2026-12-12T04:43:07Z",
+      "tags": [
+        "ai",
+        "llm",
+        "healthcare",
+        "machinelearning"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 9,
+      "description": "No GPU, a 5.6 GB quant and three tools. It got a synthetic AF workup right in 9 of 10 runs with zero malformed tool calls, doubled the apixaban dose once over a wrong age, and missed a large pneumothorax 6 times out of 6.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/medgemma-2-e4b-as-an-offline-clinical-agent-on-a-16-gb-cpu-tool-calling-fhir-and-chest-x-rays-848d128bd0d6",
+      "wordCount": 2271,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://blog.stackademic.com/medgemma-2-e4b-as-an-offline-clinical-agent-on-a-16-gb-cpu-tool-calling-fhir-and-chest-x-rays-848d128bd0d6"
+    },
+    {
+      "id": 5258930,
+      "title": "Render Workflows + Sandboxes: I Ran My AI Agent on 25 Real Bugs at Once",
+      "url": "https://dev.to/ishank-dev/render-workflows-sandboxes-i-ran-my-ai-agent-on-25-real-bugs-at-once-2ngp",
+      "publishedAt": "2026-12-14T04:45:13Z",
+      "tags": [
+        "render",
+        "aiagents",
+        "typescript",
+        "node"
+      ],
+      "reactions": 1,
+      "comments": 0,
+      "readingTimeMinutes": 12,
+      "description": "25 sandboxes in parallel, 17 real bugs fixed (14 on the first try), no Render limit hit, and a human gate before any PR. The model, not Render, set the pace.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/render-workflows-sandboxes-i-ran-my-ai-agent-on-25-real-bugs-at-once-04e0e6016a44",
+      "wordCount": 3121,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://levelup.gitconnected.com/render-workflows-sandboxes-i-ran-my-ai-agent-on-25-real-bugs-at-once-04e0e6016a44"
+    },
+    {
+      "id": 5279014,
+      "title": "TanStack Oracles: My AI Coding Agent Caught 5 Bugs My 100%-Coverage Tests Missed",
+      "url": "https://dev.to/ishank-dev/tanstack-oracles-my-ai-coding-agent-caught-5-bugs-my-100-coverage-tests-missed-56lp",
+      "publishedAt": "2026-12-16T04:46:26Z",
+      "tags": [
+        "typescript",
+        "aiagents",
+        "softwaretesting",
+        "tanstack"
+      ],
+      "reactions": 1,
+      "comments": 0,
+      "readingTimeMinutes": 10,
+      "description": "12 green unit tests, 100% line coverage, 5 one-line bugs. One oracle file caught all five, and mutation testing pushed it from 45 of 52 mutants to 48 of 48 in under 4 seconds.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/tanstack-oracles-my-ai-coding-agent-caught-5-bugs-my-100-coverage-tests-missed-fcb30abb2662",
+      "wordCount": 2517,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://blog.stackademic.com/tanstack-oracles-my-ai-coding-agent-caught-5-bugs-my-100-coverage-tests-missed-fcb30abb2662"
+    },
+    {
+      "id": 5309020,
+      "title": "Context Mode for AI Coding Agents: I Measured 43% Less Peak Context on a Real Repo",
+      "url": "https://dev.to/ishank-dev/context-mode-for-ai-coding-agents-i-measured-43-less-peak-context-on-a-real-repo-neo",
+      "publishedAt": "2026-12-19T04:44:59Z",
+      "tags": [
+        "aiagents",
+        "llm",
+        "contextengineering",
+        "opencode"
+      ],
+      "reactions": 2,
+      "comments": 5,
+      "readingTimeMinutes": 6,
+      "description": "I gave OpenCode the same three jobs on Hono, with and without Context Mode. Peak context dropped 43% and tool output dropped 66%. The bill didn't.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/context-mode-for-ai-coding-agents-i-measured-43-less-peak-context-on-a-real-repo-aeda10c3a762",
+      "wordCount": 1423,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://ai.plainenglish.io/context-mode-for-ai-coding-agents-i-measured-43-less-peak-context-on-a-real-repo-aeda10c3a762"
+    },
+    {
+      "id": 5324199,
+      "title": "AWS Amplify Gen 3 With an AI Agent: I Measured 121s Cold, 44s Warm, and Live RLS Attacks",
+      "url": "https://dev.to/ishank-dev/aws-amplify-gen-3-with-an-ai-agent-i-measured-121s-cold-44s-warm-and-live-rls-attacks-1ied",
+      "publishedAt": "2026-12-21T04:43:13Z",
+      "tags": [
+        "aws",
+        "aiagents",
+        "nextjs",
+        "postgres"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 7,
+      "description": "The launch reel promised a live full-stack app in under a minute. I timed create, cold deploy, schema migrations, rollback, and Postgres RLS attacks on a real Next.js 16 app.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/aws-amplify-gen-3-with-an-ai-agent-i-measured-121s-cold-44s-warm-and-live-rls-attacks-0537d31a964b",
+      "wordCount": 1788,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://ai.plainenglish.io/aws-amplify-gen-3-with-an-ai-agent-i-measured-121s-cold-44s-warm-and-live-rls-attacks-0537d31a964b"
+    },
+    {
+      "id": 5345192,
+      "title": "Anthropic's Rattle + My AI Agent: 82s to a Proved clamp, a $0 Bootstrap, and a Broken max Caught",
+      "url": "https://dev.to/ishank-dev/anthropics-rattle-my-ai-agent-82s-to-a-proved-clamp-a-0-bootstrap-and-a-broken-max-caught-3oh2",
+      "publishedAt": "2026-12-23T05:44:09Z",
+      "tags": [
+        "aiagents",
+        "rust",
+        "formalverification",
+        "programming"
+      ],
+      "reactions": 1,
+      "comments": 5,
+      "readingTimeMinutes": 7,
+      "description": "I built Anthropic's verified Rust-like language on free GitHub Actions, ran its 26 first programs, timed edit-to-binary, broke a contract on purpose, and had a coding agent write and prove clamp.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/anthropics-rattle-my-ai-agent-82s-to-a-proved-clamp-a-0-bootstrap-and-a-broken-max-caught-7ccde5568ba3",
+      "wordCount": 1828,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://ai.plainenglish.io/anthropics-rattle-my-ai-agent-82s-to-a-proved-clamp-a-0-bootstrap-and-a-broken-max-caught-7ccde5568ba3"
+    },
+    {
+      "id": 5373578,
+      "title": "Gemini Helium vs Gemini 4 Hydrogen: I Tested Google's Token and Cost Claims on TypeScript",
+      "url": "https://dev.to/ishank-dev/gemini-helium-vs-gemini-4-hydrogen-i-tested-googles-token-and-cost-claims-on-typescript-14de",
+      "publishedAt": "2026-12-26T04:43:47Z",
+      "tags": [
+        "gemini",
+        "aiagents",
+        "typescript",
+        "node"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 6,
+      "description": "At medium thinking, Gemini Helium cost 31.6% less than Hydrogen on the same five coding tasks. At default thinking it used 3.4% more output tokens.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/gemini-helium-vs-gemini-4-hydrogen-i-tested-googles-token-and-cost-claims-on-typescript-8bad63f12971",
+      "wordCount": 1589,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://ai.plainenglish.io/gemini-helium-vs-gemini-4-hydrogen-i-tested-googles-token-and-cost-claims-on-typescript-8bad63f12971"
+    },
+    {
+      "id": 5390560,
+      "title": "Freefall AI Agent Benchmark: 17.5 ms Instant Commands, a 4.8 s Live Task, and the v0.3.1 Safety Fix",
+      "url": "https://dev.to/ishank-dev/freefall-ai-agent-benchmark-175-ms-instant-commands-a-48-s-live-task-and-the-v031-safety-fix-5055",
+      "publishedAt": "2026-12-28T04:45:29Z",
+      "tags": [
+        "ai",
+        "agents",
+        "macos",
+        "gemini"
+      ],
+      "reactions": 0,
+      "comments": 0,
+      "readingTimeMinutes": 8,
+      "description": "On my Mac mini M4, Freefall's instant commands landed in 17.5 to 25.4 ms, and a live Background Calculator task finished in 4.796 s on Gemini.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/freefall-ai-agent-benchmark-17-5-ms-instant-commands-a-4-8-s-live-task-and-the-v0-3-1-safety-fix-ff1bc53f6778",
+      "wordCount": 1931,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://ai.plainenglish.io/freefall-ai-agent-benchmark-17-5-ms-instant-commands-a-4-8-s-live-task-and-the-v0-3-1-safety-fix-ff1bc53f6778"
+    },
+    {
+      "id": 5411270,
+      "title": "Your AI Doesn't Need Chrome: I Benchmarked Obscura vs. Blood Browser vs. Chromium",
+      "url": "https://dev.to/ishank-dev/your-ai-doesnt-need-chrome-i-benchmarked-obscura-vs-blood-browser-vs-chromium-375k",
+      "publishedAt": "2026-12-30T04:44:29Z",
+      "tags": [
+        "ai",
+        "mcp",
+        "playwright",
+        "opensource"
+      ],
+      "reactions": 0,
+      "comments": 1,
+      "readingTimeMinutes": 8,
+      "description": "Headless Chromium burned 986.7 MiB across 11 processes for 5 JS-heavy tabs. Obscura held 92.9 MiB in a single process, and Blood Browser cold-started in 14.3 ms.",
+      "canonicalUrl": "https://medium.com/@ishank.iandroid/your-ai-doesnt-need-chrome-i-benchmarked-obscura-vs-blood-browser-vs-chromium-dd036f3aabc8",
+      "wordCount": 1851,
+      "sources": [
+        "dev",
+        "medium"
+      ],
+      "mediumUrl": "https://ai.plainenglish.io/your-ai-doesnt-need-chrome-i-benchmarked-obscura-vs-blood-browser-vs-chromium-dd036f3aabc8"
+    }
+  ],
+  "github": {
+    "login": "IshankDev",
+    "name": "Ishank Choudhary",
+    "bio": "Software Architect · AI Engineer · Technical Leader | Unqork enterprise platforms · System Design · MCP | IshankDev",
+    "publicRepos": 36,
+    "followers": 11,
+    "contributions": 315,
+    "days": [
+      {
+        "date": "2026-01-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-06",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-01-07",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-01-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-12",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-01-13",
+        "count": 8,
+        "level": 2
+      },
+      {
+        "date": "2026-01-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-16",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-01-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-20",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-02-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-27",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-02-28",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-03-01",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-28",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-04-29",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-04-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-06",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-05-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-30",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-07-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-11",
+        "count": 11,
+        "level": 2
+      },
+      {
+        "date": "2026-07-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-14",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-07-15",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-07-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-17",
+        "count": 16,
+        "level": 3
+      },
+      {
+        "date": "2026-07-18",
+        "count": 34,
+        "level": 4
+      },
+      {
+        "date": "2026-07-19",
+        "count": 30,
+        "level": 4
+      },
+      {
+        "date": "2026-07-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-21",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-22",
+        "count": 8,
+        "level": 2
+      },
+      {
+        "date": "2026-07-23",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-25",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-26",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-29",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-07-30",
+        "count": 16,
+        "level": 3
+      },
+      {
+        "date": "2026-07-31",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-08-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-06",
+        "count": 27,
+        "level": 4
+      },
+      {
+        "date": "2026-08-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-14",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-15",
+        "count": 7,
+        "level": 2
+      },
+      {
+        "date": "2026-08-16",
+        "count": 7,
+        "level": 2
+      },
+      {
+        "date": "2026-08-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-04",
+        "count": 10,
+        "level": 2
+      },
+      {
+        "date": "2026-09-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-09",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-24",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-27",
+        "count": 7,
+        "level": 2
+      },
+      {
+        "date": "2026-10-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-30",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-10-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-02",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-11-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-12",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-11-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-18",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-11-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-20",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-22",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-11-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-08",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 9,
+        "level": 2
+      },
+      {
+        "date": "2026-12-10",
+        "count": 13,
+        "level": 2
+      },
+      {
+        "date": "2026-12-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-19",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0,
+        "level": 0
+      }
+    ],
+    "reposCreated2026": [
+      {
+        "name": "ishank-2026-journey",
+        "url": "https://github.com/IshankDev/ishank-2026-journey",
+        "description": "for the journey of 2026",
+        "createdAt": "2026-12-31T04:10:38Z",
+        "pushedAt": "2026-12-31T04:10:40Z",
+        "stars": 0,
+        "language": null,
+        "fork": false
+      },
+      {
+        "name": "rattle-hands-on",
+        "url": "https://github.com/IshankDev/rattle-hands-on",
+        "description": null,
+        "createdAt": "2026-12-19T15:56:22Z",
+        "pushedAt": "2026-12-19T16:03:25Z",
+        "stars": 1,
+        "language": "Shell",
+        "fork": false
+      },
+      {
+        "name": "slugify",
+        "url": "https://github.com/IshankDev/slugify",
+        "description": "Slugify a string",
+        "createdAt": "2026-12-10T07:00:13Z",
+        "pushedAt": "2026-12-10T08:53:10Z",
+        "stars": 0,
+        "language": null,
+        "fork": true
+      },
+      {
+        "name": "render-fix-my-tests-agent",
+        "url": "https://github.com/IshankDev/render-fix-my-tests-agent",
+        "description": "for render fix",
+        "createdAt": "2026-12-10T06:59:48Z",
+        "pushedAt": "2026-12-10T13:07:12Z",
+        "stars": 0,
+        "language": "TypeScript",
+        "fork": false
+      },
+      {
+        "name": "hackershelf",
+        "url": "https://github.com/IshankDev/hackershelf",
+        "description": "for hackershelf creation ",
+        "createdAt": "2026-11-02T14:23:30Z",
+        "pushedAt": "2026-11-02T22:36:08Z",
+        "stars": 1,
+        "language": "Python",
+        "fork": false
+      },
+      {
+        "name": "inknest-article-platform",
+        "url": "https://github.com/IshankDev/inknest-article-platform",
+        "description": "InkNest — full-stack article publishing platform (Spring Boot + Angular + PostgreSQL) take-home submission",
+        "createdAt": "2026-11-22T12:02:51Z",
+        "pushedAt": "2026-11-22T12:19:57Z",
+        "stars": 0,
+        "language": "HTML",
+        "fork": false
+      },
+      {
+        "name": "weave-decision-explorer",
+        "url": "https://github.com/IshankDev/weave-decision-explorer",
+        "description": "Unofficial Routing Decision Explorer for Weave Router",
+        "createdAt": "2026-10-30T03:22:01Z",
+        "pushedAt": "2026-10-30T03:24:49Z",
+        "stars": 0,
+        "language": "TypeScript",
+        "fork": false
+      },
+      {
+        "name": "chromium-migrate",
+        "url": "https://github.com/IshankDev/chromium-migrate",
+        "description": "Production-grade CLI to migrate Chromium browser profiles between Chrome, Brave, Arc, Edge, Vivaldi, Opera, and more",
+        "createdAt": "2026-07-31T17:27:32Z",
+        "pushedAt": "2026-07-31T17:39:29Z",
+        "stars": 2,
+        "language": "TypeScript",
+        "fork": false
+      },
+      {
+        "name": "3d-print-product-catalog",
+        "url": "https://github.com/IshankDev/3d-print-product-catalog",
+        "description": "Generate a complete sales catalog for 3D printed products from one photo — marketplace listing images for Etsy, Amazon, Shopify, and D2C.",
+        "createdAt": "2026-09-04T15:32:41Z",
+        "pushedAt": "2026-12-09T04:54:01Z",
+        "stars": 0,
+        "language": null,
+        "fork": false
+      },
+      {
+        "name": "dify",
+        "url": "https://github.com/IshankDev/dify",
+        "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+        "createdAt": "2026-07-26T07:49:20Z",
+        "pushedAt": "2026-07-27T04:44:17Z",
+        "stars": 0,
+        "language": null,
+        "fork": true
+      },
+      {
+        "name": "gemini-cli",
+        "url": "https://github.com/IshankDev/gemini-cli",
+        "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+        "createdAt": "2026-07-25T18:02:06Z",
+        "pushedAt": "2026-07-25T18:11:11Z",
+        "stars": 0,
+        "language": null,
+        "fork": true
+      },
+      {
+        "name": "open-design",
+        "url": "https://github.com/IshankDev/open-design",
+        "description": "🎨 The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / Gemini / OpenCode / Qwen & 20+ CLIs via BYOK.",
+        "createdAt": "2026-07-23T16:07:49Z",
+        "pushedAt": "2026-07-23T16:07:53Z",
+        "stars": 0,
+        "language": null,
+        "fork": true
+      },
+      {
+        "name": "RunnerGallery",
+        "url": "https://github.com/IshankDev/RunnerGallery",
+        "description": "A gallery of custom runners for RunCat.",
+        "createdAt": "2026-07-15T17:02:08Z",
+        "pushedAt": "2026-07-24T03:36:01Z",
+        "stars": 0,
+        "language": null,
+        "fork": true
+      }
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "name": "January",
+      "contributions": 23,
+      "activeDays": 8,
+      "articles": [],
+      "repos": [],
+      "words": 0
+    },
+    {
+      "month": 2,
+      "name": "February",
+      "contributions": 14,
+      "activeDays": 7,
+      "articles": [],
+      "repos": [],
+      "words": 0
+    },
+    {
+      "month": 3,
+      "name": "March",
+      "contributions": 3,
+      "activeDays": 3,
+      "articles": [],
+      "repos": [],
+      "words": 0
+    },
+    {
+      "month": 4,
+      "name": "April",
+      "contributions": 6,
+      "activeDays": 2,
+      "articles": [],
+      "repos": [],
+      "words": 0
+    },
+    {
+      "month": 5,
+      "name": "May",
+      "contributions": 4,
+      "activeDays": 1,
+      "articles": [],
+      "repos": [],
+      "words": 0
+    },
+    {
+      "month": 6,
+      "name": "June",
+      "contributions": 4,
+      "activeDays": 2,
+      "articles": [],
+      "repos": [],
+      "words": 0
+    },
+    {
+      "month": 7,
+      "name": "July",
+      "contributions": 139,
+      "activeDays": 15,
+      "articles": [],
+      "repos": [
+        "chromium-migrate",
+        "dify",
+        "gemini-cli",
+        "open-design",
+        "RunnerGallery"
+      ],
+      "words": 0
+    },
+    {
+      "month": 8,
+      "name": "August",
+      "contributions": 44,
+      "activeDays": 6,
+      "articles": [],
+      "repos": [],
+      "words": 0
+    },
+    {
+      "month": 9,
+      "name": "September",
+      "contributions": 13,
+      "activeDays": 4,
+      "articles": [
+        4543841,
+        4561519,
+        4570640,
+        4580017,
+        4603177,
+        4628398,
+        4636247,
+        4647103,
+        4655155,
+        4672974,
+        4697636,
+        4759716,
+        4774975
+      ],
+      "repos": [
+        "3d-print-product-catalog"
+      ],
+      "words": 24833
+    },
+    {
+      "month": 10,
+      "name": "October",
+      "contributions": 12,
+      "activeDays": 4,
+      "articles": [
+        4799210,
+        4810086,
+        4826614,
+        4835856,
+        4847841,
+        4865641,
+        4875327,
+        4908686,
+        4913456,
+        4932083
+      ],
+      "repos": [
+        "weave-decision-explorer"
+      ],
+      "words": 18489
+    },
+    {
+      "month": 11,
+      "name": "November",
+      "contributions": 20,
+      "activeDays": 7,
+      "articles": [
+        4966584,
+        4982105,
+        4991899,
+        5004295,
+        5033476,
+        5055026,
+        5062668,
+        5085898,
+        5097471,
+        5113513,
+        5136794,
+        5148886
+      ],
+      "repos": [
+        "hackershelf",
+        "inknest-article-platform"
+      ],
+      "words": 26317
+    },
+    {
+      "month": 12,
+      "name": "December",
+      "contributions": 33,
+      "activeDays": 6,
+      "articles": [
+        5164202,
+        5188476,
+        5202284,
+        5219502,
+        5244874,
+        5258930,
+        5279014,
+        5309020,
+        5324199,
+        5345192,
+        5373578,
+        5390560,
+        5411270
+      ],
+      "repos": [
+        "ishank-2026-journey",
+        "rattle-hands-on",
+        "slugify",
+        "render-fix-my-tests-agent"
+      ],
+      "words": 28340
+    }
+  ]
+}
